@@ -1,0 +1,167 @@
+25-12-25.22:51:26.474 [main            ] WARN  DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/D:/tools/maven/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/D:/tools/maven/repository/org/json/json/20231013/json-20231013.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+25-12-25.22:51:26.499 [main            ] INFO  RAGTest                - Starting RAGTest using Java 21.0.9 with PID 25752 (started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app)
+25-12-25.22:51:26.500 [main            ] INFO  RAGTest                - The following 1 profile is active: "dev"
+25-12-25.22:51:27.416 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-25.22:51:27.419 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-25.22:51:27.448 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+25-12-25.22:51:28.641 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-25.22:51:28.903 [main            ] INFO  HikariPool             - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2c0bf8f
+25-12-25.22:51:28.904 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-25.22:51:30.469 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-25.22:51:30.784 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-25.22:51:30.956 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-25.22:51:31.348 [main            ] INFO  RAGTest                - Started RAGTest in 5.448 seconds (process running for 6.442)
+25-12-25.22:51:33.112 [main            ] INFO  RAGTest                - 上传完成
+25-12-25.22:51:33.158 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-25.22:51:33.165 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-25.23:07:59.717 [main            ] WARN  DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/D:/tools/maven/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/D:/tools/maven/repository/org/json/json/20231013/json-20231013.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+25-12-25.23:07:59.738 [main            ] INFO  RAGTest                - Starting RAGTest using Java 21.0.9 with PID 41460 (started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app)
+25-12-25.23:07:59.739 [main            ] INFO  RAGTest                - The following 1 profile is active: "dev"
+25-12-25.23:08:00.690 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-25.23:08:00.695 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-25.23:08:00.727 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+25-12-25.23:08:01.905 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-25.23:08:02.142 [main            ] INFO  HikariPool             - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7f91ef72
+25-12-25.23:08:02.144 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-25.23:08:04.601 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-25.23:08:04.915 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:08:05.052 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:08:05.473 [main            ] INFO  RAGTest                - Started RAGTest in 6.351 seconds (process running for 7.429)
+25-12-25.23:08:15.578 [main            ] INFO  RAGTest                - 测试结果：{"metadata":{"promptMetadata":{},"rateLimit":{"requestsLimit":0,"requestsRemaining":0,"requestsReset":{"nano":0,"negative":false,"positive":false,"seconds":0,"units":["SECONDS","NANOS"],"zero":true},"tokensLimit":0,"tokensRemaining":0,"tokensReset":{"$ref":"$.metadata.rateLimit.requestsReset"}},"usage":{"generationTokens":0,"promptTokens":0,"totalTokens":0}},"result":{"metadata":{"contentFilterMetadata":{"generationTokens":114,"promptTokens":74,"totalTokens":188},"finishReason":"unknown"},"output":{"content":"<think>\n首先，我看到用户提供了“王大瓜，今年93岁”的信息，并询问了“哪年出生”。根据提供的文档，王大瓜今年93岁。那么，他的出生年份应该是现在的年份减去93。\n\n假设现在是2024年，那么他的出生年份就是2024 - 93 = 1931年。\n</think>\n\n王大瓜今年93岁，因此他出生于1931年。  \n\\boxed{1931}","media":[],"messageType":"ASSISTANT","properties":{}}},"results":[{"$ref":"$.metadata.rateLimit.result"}]}
+25-12-25.23:08:15.614 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-25.23:08:15.621 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-25.23:15:51.012 [main            ] WARN  DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/D:/tools/maven/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/D:/tools/maven/repository/org/json/json/20231013/json-20231013.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+25-12-25.23:15:51.033 [main            ] INFO  RAGTest                - Starting RAGTest using Java 21.0.9 with PID 35432 (started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app)
+25-12-25.23:15:51.034 [main            ] INFO  RAGTest                - The following 1 profile is active: "dev"
+25-12-25.23:15:51.961 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-25.23:15:51.965 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-25.23:15:51.995 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+25-12-25.23:15:53.227 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-25.23:15:53.499 [main            ] INFO  HikariPool             - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6dc5c341
+25-12-25.23:15:53.501 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-25.23:15:55.621 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-25.23:15:55.950 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:15:56.069 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:15:56.495 [main            ] INFO  RAGTest                - Started RAGTest in 6.023 seconds (process running for 7.011)
+25-12-25.23:15:58.135 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-25.23:15:58.143 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-25.23:16:33.055 [main            ] WARN  DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/D:/tools/maven/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/D:/tools/maven/repository/org/json/json/20231013/json-20231013.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+25-12-25.23:16:33.076 [main            ] INFO  RAGTest                - Starting RAGTest using Java 21.0.9 with PID 54692 (started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app)
+25-12-25.23:16:33.076 [main            ] INFO  RAGTest                - The following 1 profile is active: "dev"
+25-12-25.23:16:33.971 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-25.23:16:33.975 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-25.23:16:34.015 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+25-12-25.23:16:35.197 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-25.23:16:35.400 [main            ] INFO  HikariPool             - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7f91ef72
+25-12-25.23:16:35.401 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-25.23:16:37.032 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-25.23:16:37.321 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:16:37.435 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:16:37.813 [main            ] INFO  RAGTest                - Started RAGTest in 5.276 seconds (process running for 6.261)
+25-12-25.23:16:39.221 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-25.23:16:39.230 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-25.23:54:51.808 [main            ] WARN  DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/D:/tools/maven/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/D:/tools/maven/repository/org/json/json/20231013/json-20231013.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+25-12-25.23:54:51.829 [main            ] INFO  RAGTest                - Starting RAGTest using Java 21.0.9 with PID 684 (started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app)
+25-12-25.23:54:51.829 [main            ] INFO  RAGTest                - The following 1 profile is active: "dev"
+25-12-25.23:54:52.790 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-25.23:54:52.794 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-25.23:54:52.823 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+25-12-25.23:54:54.022 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-25.23:54:54.368 [main            ] INFO  HikariPool             - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@20cf2675
+25-12-25.23:54:54.370 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-25.23:54:56.805 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-25.23:54:57.115 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:54:57.231 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:54:57.649 [main            ] INFO  RAGTest                - Started RAGTest in 6.524 seconds (process running for 7.543)
+25-12-25.23:54:59.251 [main            ] INFO  TextSplitter           - Splitting up document into 5 chunks.
+25-12-25.23:55:03.952 [main            ] INFO  RAGTest                - 上传完成
+25-12-25.23:55:03.984 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-25.23:55:03.988 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-25.23:55:57.957 [main            ] WARN  DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/D:/tools/maven/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/D:/tools/maven/repository/org/json/json/20231013/json-20231013.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+25-12-25.23:55:57.979 [main            ] INFO  RAGTest                - Starting RAGTest using Java 21.0.9 with PID 13640 (started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app)
+25-12-25.23:55:57.980 [main            ] INFO  RAGTest                - The following 1 profile is active: "dev"
+25-12-25.23:55:58.911 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-25.23:55:58.914 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-25.23:55:58.946 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+25-12-25.23:56:00.397 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-25.23:56:00.708 [main            ] INFO  HikariPool             - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@38fd4c9e
+25-12-25.23:56:00.710 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-25.23:56:02.246 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-25.23:56:02.590 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:56:02.715 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:56:03.156 [main            ] INFO  RAGTest                - Started RAGTest in 5.771 seconds (process running for 6.751)
+25-12-25.23:56:50.079 [main            ] INFO  RAGTest                - 测试结果：{"metadata":{"promptMetadata":{},"rateLimit":{"requestsLimit":0,"requestsRemaining":0,"requestsReset":{"nano":0,"negative":false,"positive":false,"seconds":0,"units":["SECONDS","NANOS"],"zero":true},"tokensLimit":0,"tokensRemaining":0,"tokensReset":{"$ref":"$.metadata.rateLimit.requestsReset"}},"usage":{"generationTokens":0,"promptTokens":0,"totalTokens":0}},"result":{"metadata":{"contentFilterMetadata":{"generationTokens":375,"promptTokens":1961,"totalTokens":2336},"finishReason":"unknown"},"output":{"content":"<think>\n嗯，我现在需要回答关于“建设团队做了啥”的问题。首先，我要仔细阅读提供的 DOCUMENTS内容，找出与建设相关的内容。\n\n从文档中可以看到，第3条提到根据第一批建设任务组织地市尽快与移动进行需求统筹沟通，确认室分共享建设分工。这表明地市和移动公司需要加强合作，分配室分来优化建设进度。此外，其他地方可能也在类似的合作基础上开展建设工作，以确保整体项目的顺利推进。\n\n还有一个重要点是第4条提到集团七期工程方案编制，特别是对出站设备的需求评估。这里明确指出省集团要调整批复规模的计划，并提到了超 cliff级的室分。这表明地市和移动公司需要共同制定出省集团七期工程方案，确保出站设备和室分需求得到满足。\n\n综合来看，地市和移动公司之间的合作对于整个项目来说是关键。通过这一合作，可以优化资源分配，提高建设效率，并确保出站设备和室分需求的全面满足。\n</think>\n\n地市与移动公司之间的合作对整个项目至关重要。根据文档中提到的内容：\n\n1. ** room 分共享**：地市与移动公司共同参与了高速、高铁等场景的室外站市场化共建方案讨论，以实现技术规范和技术规模的优化。\n\n2. ** 室分需求评估**：在制定省集团七期工程方案编制时，地市和移动公司制定了相应计划，调整出站设备和室分需求的规划。这包括了对前期超 cliff级室分的梳理，并对重点场景5G覆盖率进行评价。\n\n因此，“建设团队做了啥”主要是指地市与移动公司之间的合作，优化资源配置、制定优化方案以确保出站设备和室分需求得到满足。","media":[],"messageType":"ASSISTANT","properties":{}}},"results":[{"$ref":"$.metadata.rateLimit.result"}]}
+25-12-25.23:56:50.118 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-25.23:56:50.125 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-25.23:57:49.685 [main            ] WARN  DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer - 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/D:/tools/maven/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/D:/tools/maven/repository/org/json/json/20231013/json-20231013.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+25-12-25.23:57:49.702 [main            ] INFO  RAGTest                - Starting RAGTest using Java 21.0.9 with PID 6448 (started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app)
+25-12-25.23:57:49.703 [main            ] INFO  RAGTest                - The following 1 profile is active: "dev"
+25-12-25.23:57:50.563 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-25.23:57:50.566 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-25.23:57:50.595 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+25-12-25.23:57:51.835 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-25.23:57:52.042 [main            ] INFO  HikariPool             - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2027ca12
+25-12-25.23:57:52.044 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-25.23:57:53.386 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-25.23:57:53.722 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:57:53.833 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-25.23:57:54.231 [main            ] INFO  RAGTest                - Started RAGTest in 5.124 seconds (process running for 6.042)
+25-12-25.23:58:52.713 [main            ] INFO  RAGTest                - 测试结果：{"metadata":{"promptMetadata":{},"rateLimit":{"requestsLimit":0,"requestsRemaining":0,"requestsReset":{"nano":0,"negative":false,"positive":false,"seconds":0,"units":["SECONDS","NANOS"],"zero":true},"tokensLimit":0,"tokensRemaining":0,"tokensReset":{"$ref":"$.metadata.rateLimit.requestsReset"}},"usage":{"generationTokens":0,"promptTokens":0,"totalTokens":0}},"result":{"metadata":{"contentFilterMetadata":{"generationTokens":555,"promptTokens":1968,"totalTokens":2523},"finishReason":"unknown"},"output":{"content":"<think>\n好的，我现在需要回答用户的问题：“24年5G第五批任务都有什么？完成情况怎么样”。首先，我应该仔细阅读提供的 DOCUMENTS信息，找到关于5G建设的详细部分。\n\n从提供的文档中，我发现有几个关键点涉及到5G建设。比如，第一部分提到“2024年5G第五批任务”有几项具体的工作任务。具体来说：\n\n1. **5802第二批工程**：下发了2174套，已安装了1716套，进度43%。\n2. **5G中高频任务**：下发了619套，已安装了303套，进度28%。\n3. **200M扩容任务**：下发了94个站点，完成91个，进度97%。\n\n这些信息展示了5G建设的进展和各个部分的具体工作量。接下来，我需要将这些数据整合到回答中，说明5G任务包括哪些具体的工作，并指出当前已完成的阶段和进展情况。\n\n同时，我要注意不要遗漏其他相关的任务，比如2025年第一批任务中的室外站、室分建设和200M扩容等。虽然这部分信息在文档中提到，但用户的问题是关于5G第五批任务，所以主要集中在第一部分的内容上。\n\n最后，确保回答结构清晰，先介绍任务内容，再说明完成情况，这样用户能够一目了然地了解5G建设的进展和进度。\n</think>\n\n2024年5G第五批任务主要包括以下具体工作：\n\n1. **5802第二批工程**：\n   - 发起了2174套5G设备装机调试。\n   - 完成已安装数量：1716套，占总设备数的约43%。\n   - 进度：目前进度为43%，接近尾声。\n\n2. **5G中高频任务**：\n   - 发起了619套高功率5G设备装机调试。\n   - 完成已安装数量：303套，占总设备数的约28%。\n   - 进度：目前进度为28%，接近尾声。\n\n3. **200M扩容任务**：\n   - 发起了94个站点的5G基站升级工作。\n   - 完成已安装数量：91台，占总设备数的约97%。\n   - 进度：目前进度为97%，接近尾声。\n\n总体而言，2024年5G第五批任务进展顺利，各部分工作推进顺利。","media":[],"messageType":"ASSISTANT","properties":{}}},"results":[{"$ref":"$.metadata.rateLimit.result"}]}
+25-12-25.23:58:52.821 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-25.23:58:52.832 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.

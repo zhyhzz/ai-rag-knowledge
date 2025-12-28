@@ -1,0 +1,32 @@
+spring:
+  web:
+    reactive:
+      timeout: 5m  # 或者更长，比如 10m
+
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: postgres
+    url: jdbc:postgresql://127.0.0.1:5432/ai-rag-knowledge
+    type: com.zaxxer.hikari.HikariDataSource
+  ai:
+    ollama:
+      base-url: http://127.0.0.1:11434
+      embedding:
+        options:
+          num-batch: 512
+        model: nomic-embed-text
+
+redis:
+  sdk:
+    config:
+      host: 127.0.0.1
+      port: 6379
+      pool-size: 10
+      min-idle-size: 5
+      idle-timeout: 30000
+      connect-timeout: 5000
+      retry-attempts: 3
+      retry-interval: 1000
+      ping-interval: 60000
+      keep-alive: true

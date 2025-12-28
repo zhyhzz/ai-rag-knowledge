@@ -1,0 +1,2789 @@
+25-12-26.01:05:30.725 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.01:05:30.730 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.01:05:38.658 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 29940 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.01:05:38.659 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.01:05:39.520 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.01:05:39.523 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.01:05:39.561 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+25-12-26.01:05:40.456 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.01:05:40.473 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.01:05:40.474 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.01:05:40.475 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.01:05:40.580 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.01:05:40.580 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1843 ms
+25-12-26.01:05:41.181 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.01:05:41.386 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@32ccceb8
+25-12-26.01:05:41.388 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.01:05:43.023 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.01:05:43.318 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:05:43.470 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:05:44.233 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.01:05:44.244 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.01:05:44.251 [main            ] INFO  Application            - Started Application in 6.174 seconds (process running for 6.868)
+25-12-26.01:06:10.233 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.01:06:10.233 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.01:06:10.234 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+25-12-26.01:10:24.034 [http-nio-8090-exec-9] INFO  TextSplitter           - Splitting up document into 5 chunks.
+25-12-26.01:27:14.657 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.01:27:14.660 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.01:27:20.301 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 53348 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.01:27:20.303 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.01:27:21.051 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.01:27:21.053 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.01:27:21.081 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+25-12-26.01:27:21.869 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.01:27:21.880 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.01:27:21.882 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.01:27:21.883 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.01:27:21.977 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.01:27:21.977 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1629 ms
+25-12-26.01:27:22.448 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.01:27:22.604 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@6e49b011
+25-12-26.01:27:22.606 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.01:27:24.307 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.01:27:24.706 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:27:24.833 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:27:25.508 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.01:27:25.518 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.01:27:25.525 [main            ] INFO  Application            - Started Application in 5.796 seconds (process running for 6.454)
+25-12-26.01:32:06.367 [http-nio-8090-exec-7] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.01:32:06.367 [http-nio-8090-exec-7] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.01:32:06.372 [http-nio-8090-exec-7] INFO  DispatcherServlet      - Completed initialization in 4 ms
+25-12-26.01:32:38.551 [http-nio-8090-exec-3] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.01:33:55.533 [http-nio-8090-exec-8] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.01:42:31.062 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.01:42:31.066 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.01:42:35.805 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 58952 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.01:42:35.807 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.01:42:36.559 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.01:42:36.564 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.01:42:36.606 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+25-12-26.01:42:37.447 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.01:42:37.457 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.01:42:37.459 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.01:42:37.459 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.01:42:37.551 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.01:42:37.552 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1704 ms
+25-12-26.01:42:38.104 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.01:42:38.248 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@1255de25
+25-12-26.01:42:38.250 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.01:42:39.990 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.01:42:40.291 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:42:40.425 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:42:41.112 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.01:42:41.123 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.01:42:41.131 [main            ] INFO  Application            - Started Application in 5.853 seconds (process running for 6.491)
+25-12-26.01:43:19.890 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.01:43:19.893 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.01:43:24.437 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 54232 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.01:43:24.439 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.01:43:25.360 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.01:43:25.366 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.01:43:25.402 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+25-12-26.01:43:26.208 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.01:43:26.220 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.01:43:26.223 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.01:43:26.223 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.01:43:26.336 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.01:43:26.337 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1851 ms
+25-12-26.01:43:26.864 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.01:43:27.041 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@5e8f0f98
+25-12-26.01:43:27.043 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.01:43:27.728 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.01:43:28.043 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:43:28.155 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:43:28.877 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.01:43:28.887 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.01:43:28.894 [main            ] INFO  Application            - Started Application in 5.019 seconds (process running for 5.705)
+25-12-26.01:43:37.921 [http-nio-8090-exec-2] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.01:43:37.921 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.01:43:37.924 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Completed initialization in 3 ms
+25-12-26.01:44:09.933 [http-nio-8090-exec-3] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.01:44:32.439 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.01:44:32.441 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.01:44:47.588 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 47544 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.01:44:47.597 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.01:44:50.545 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.01:44:50.554 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.01:44:50.660 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 50 ms. Found 0 Redis repository interfaces.
+25-12-26.01:44:53.642 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.01:44:53.672 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.01:44:53.676 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.01:44:53.677 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.01:44:54.116 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.01:44:54.118 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6337 ms
+25-12-26.01:44:55.972 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.01:44:56.490 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@1da5c19d
+25-12-26.01:44:56.495 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.01:44:59.082 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.01:45:00.263 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:45:00.554 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:45:02.968 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.01:45:02.999 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.01:45:03.024 [main            ] INFO  Application            - Started Application in 17.796 seconds (process running for 19.275)
+25-12-26.01:45:07.539 [http-nio-8090-exec-2] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.01:45:07.540 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.01:45:07.545 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Completed initialization in 4 ms
+25-12-26.01:45:39.061 [http-nio-8090-exec-3] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.01:47:57.445 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.01:47:57.449 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.01:48:02.727 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 35740 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.01:48:02.728 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.01:48:03.528 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.01:48:03.530 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.01:48:03.559 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+25-12-26.01:48:04.494 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.01:48:04.509 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.01:48:04.511 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.01:48:04.511 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.01:48:04.610 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.01:48:04.611 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1841 ms
+25-12-26.01:48:05.120 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.01:48:05.281 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@d13379e
+25-12-26.01:48:05.282 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.01:48:05.998 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.01:48:06.306 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:48:06.464 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:48:07.087 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.01:48:07.097 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.01:48:07.103 [main            ] INFO  Application            - Started Application in 5.022 seconds (process running for 5.717)
+25-12-26.01:48:12.113 [http-nio-8090-exec-2] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.01:48:12.115 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.01:48:12.120 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Completed initialization in 5 ms
+25-12-26.01:48:44.142 [http-nio-8090-exec-3] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.01:50:00.261 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.01:50:00.267 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.01:50:07.538 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 38320 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.01:50:07.545 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.01:50:10.381 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.01:50:10.393 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.01:50:10.497 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 44 ms. Found 0 Redis repository interfaces.
+25-12-26.01:50:11.368 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.01:50:11.379 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.01:50:11.382 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.01:50:11.382 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.01:50:11.487 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.01:50:11.488 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3770 ms
+25-12-26.01:50:11.988 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.01:50:12.146 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@7a62d697
+25-12-26.01:50:12.147 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.01:50:12.859 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.01:50:13.159 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:50:13.281 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.01:50:13.938 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.01:50:13.949 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.01:50:13.954 [main            ] INFO  Application            - Started Application in 8.765 seconds (process running for 10.002)
+25-12-26.01:50:18.735 [http-nio-8090-exec-6] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.01:50:18.736 [http-nio-8090-exec-6] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.01:50:18.741 [http-nio-8090-exec-6] INFO  DispatcherServlet      - Completed initialization in 4 ms
+25-12-26.01:50:50.992 [http-nio-8090-exec-3] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.01:52:11.955 [http-nio-8090-exec-2] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.01:53:04.965 [http-nio-8090-exec-9] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.02:01:59.207 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.02:01:59.210 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.02:02:16.478 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 9520 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.02:02:16.480 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.02:02:17.235 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.02:02:17.240 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.02:02:17.282 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+25-12-26.02:02:18.091 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.02:02:18.101 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.02:02:18.103 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.02:02:18.103 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.02:02:18.209 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.02:02:18.209 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1686 ms
+25-12-26.02:02:18.778 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.02:02:18.974 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@336d28a1
+25-12-26.02:02:18.976 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.02:02:20.512 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.02:02:20.858 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:02:20.970 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:02:21.693 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.02:02:21.703 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.02:02:21.709 [main            ] INFO  Application            - Started Application in 5.783 seconds (process running for 6.395)
+25-12-26.02:02:43.177 [http-nio-8090-exec-6] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.02:02:43.177 [http-nio-8090-exec-6] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.02:02:43.181 [http-nio-8090-exec-6] INFO  DispatcherServlet      - Completed initialization in 3 ms
+25-12-26.02:03:14.737 [http-nio-8090-exec-3] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.02:03:49.956 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.02:03:49.972 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.02:03:54.810 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 66564 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.02:03:54.812 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.02:03:55.544 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.02:03:55.547 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.02:03:55.574 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+25-12-26.02:03:56.290 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.02:03:56.301 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.02:03:56.303 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.02:03:56.303 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.02:03:56.399 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.02:03:56.399 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1543 ms
+25-12-26.02:03:57.003 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.02:03:57.135 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@4cd5fc46
+25-12-26.02:03:57.137 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.02:03:58.020 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.02:03:58.351 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:03:58.470 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:03:59.153 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.02:03:59.162 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.02:03:59.169 [main            ] INFO  Application            - Started Application in 4.97 seconds (process running for 5.58)
+25-12-26.02:04:08.858 [http-nio-8090-exec-2] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.02:04:08.859 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.02:04:08.862 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Completed initialization in 3 ms
+25-12-26.02:04:40.195 [http-nio-8090-exec-3] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.02:06:29.768 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.02:06:29.771 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.02:06:37.203 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 61860 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.02:06:37.209 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.02:06:39.888 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.02:06:39.899 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.02:06:39.995 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 46 ms. Found 0 Redis repository interfaces.
+25-12-26.02:06:43.075 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.02:06:43.115 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.02:06:43.122 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.02:06:43.123 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.02:06:43.585 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.02:06:43.586 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6169 ms
+25-12-26.02:06:45.205 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.02:06:45.763 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@7c8df667
+25-12-26.02:06:45.770 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.02:06:47.369 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.02:06:47.686 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:06:47.800 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:06:48.490 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.02:06:48.503 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.02:06:48.510 [main            ] INFO  Application            - Started Application in 13.652 seconds (process running for 16.282)
+25-12-26.02:06:53.026 [http-nio-8090-exec-5] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.02:06:53.026 [http-nio-8090-exec-5] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.02:06:53.030 [http-nio-8090-exec-5] INFO  DispatcherServlet      - Completed initialization in 3 ms
+25-12-26.02:07:24.541 [http-nio-8090-exec-7] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.02:08:05.334 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.02:08:05.337 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.02:08:08.238 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 62036 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.02:08:08.239 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.02:08:10.838 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.02:08:10.850 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.02:08:10.960 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 41 ms. Found 0 Redis repository interfaces.
+25-12-26.02:08:13.834 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.02:08:13.880 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.02:08:13.886 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.02:08:13.886 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.02:08:14.284 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.02:08:14.285 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6001 ms
+25-12-26.02:08:15.977 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.02:08:16.399 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@1827fc4e
+25-12-26.02:08:16.404 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.02:08:18.923 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.02:08:19.897 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:08:20.239 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:08:22.374 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.02:08:22.409 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.02:08:22.440 [main            ] INFO  Application            - Started Application in 14.706 seconds (process running for 15.352)
+25-12-26.02:08:39.990 [http-nio-8090-exec-3] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.02:08:39.991 [http-nio-8090-exec-3] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.02:08:39.994 [http-nio-8090-exec-3] INFO  DispatcherServlet      - Completed initialization in 2 ms
+25-12-26.02:09:11.437 [http-nio-8090-exec-2] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.02:10:09.615 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.02:10:09.618 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.02:10:16.825 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 40348 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.02:10:16.827 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.02:10:17.492 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.02:10:17.494 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.02:10:17.528 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+25-12-26.02:10:18.210 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.02:10:18.220 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.02:10:18.221 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.02:10:18.221 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.02:10:18.312 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.02:10:18.312 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1446 ms
+25-12-26.02:10:18.779 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.02:10:18.928 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@2965dd88
+25-12-26.02:10:18.930 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.02:10:19.659 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.02:10:19.906 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:10:20.020 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:10:20.634 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.02:10:20.644 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.02:10:20.649 [main            ] INFO  Application            - Started Application in 4.356 seconds (process running for 6.207)
+25-12-26.02:10:25.746 [http-nio-8090-exec-5] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.02:10:25.746 [http-nio-8090-exec-5] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.02:10:25.749 [http-nio-8090-exec-5] INFO  DispatcherServlet      - Completed initialization in 2 ms
+25-12-26.02:10:57.681 [http-nio-8090-exec-4] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.02:14:13.856 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.02:14:13.864 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.02:14:25.457 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 51120 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.02:14:25.464 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.02:14:27.772 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.02:14:27.785 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.02:14:27.889 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 47 ms. Found 0 Redis repository interfaces.
+25-12-26.02:14:30.313 [main            ] WARN  AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+25-12-26.02:14:30.335 [main            ] INFO  ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+25-12-26.02:14:30.432 [main            ] ERROR LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of method errorPageCustomizer in org.springframework.boot.autoconfigure.web.servlet.error.ErrorMvcAutoConfiguration required a bean of type 'org.springframework.boot.autoconfigure.web.servlet.DispatcherServletPath' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.boot.autoconfigure.web.servlet.DispatcherServletPath' in your configuration.
+
+25-12-26.02:18:20.536 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 47952 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.02:18:20.537 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.02:18:21.166 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.02:18:21.168 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.02:18:21.193 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-12-26.02:18:21.854 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.02:18:21.864 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.02:18:21.865 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.02:18:21.866 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.02:18:21.953 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.02:18:21.954 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1383 ms
+25-12-26.02:18:22.385 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.02:18:22.511 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@4fc3529
+25-12-26.02:18:22.513 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.02:18:23.882 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.02:18:24.148 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:18:24.281 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.02:18:24.878 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.02:18:24.888 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.02:18:24.894 [main            ] INFO  Application            - Started Application in 4.859 seconds (process running for 5.428)
+25-12-26.02:18:29.729 [http-nio-8090-exec-6] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.02:18:29.730 [http-nio-8090-exec-6] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.02:18:29.734 [http-nio-8090-exec-6] INFO  DispatcherServlet      - Completed initialization in 4 ms
+25-12-26.08:34:25.585 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0xf9dcc2a0, L:/127.0.0.1:55794 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.644 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x93e56c0e, L:/127.0.0.1:55793 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.644 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x521b55e1, L:/127.0.0.1:55797 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.645 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x411f0697, L:/127.0.0.1:55798 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.645 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x67727900, L:/127.0.0.1:55799 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.645 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x61be6375, L:/127.0.0.1:55803 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.647 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0xaee4ef80, L:/127.0.0.1:55806 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.648 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0xfc671e27, L:/127.0.0.1:55807 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.648 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0xbf07328a, L:/127.0.0.1:55808 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.648 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x52bd4ce3, L:/127.0.0.1:55809 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.648 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x194afb15, L:/127.0.0.1:55810 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.648 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x117eb08f, L:/127.0.0.1:55812 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.648 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x278b8059, L:/127.0.0.1:55813 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.648 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x19124467, L:/127.0.0.1:55814 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.648 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0x3c4c3b33, L:/127.0.0.1:55815 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:25.649 [redisson-timer-4-1] ERROR PingConnectionHandler  - Unable to send PING command over channel: [id: 0xb0a5b1aa, L:/127.0.0.1:55817 - R:localhost/127.0.0.1:6379]
+org.redisson.client.RedisTimeoutException: Command execution timeout for command: (PING), params: [], Redis client: [addr=redis://localhost:6379,localhost/127.0.0.1:6379]
+	at org.redisson.client.RedisConnection.lambda$async$2(RedisConnection.java:295)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.run(HashedWheelTimer.java:706)
+	at io.netty.util.concurrent.ImmediateExecutor.execute(ImmediateExecutor.java:34)
+	at io.netty.util.HashedWheelTimer$HashedWheelTimeout.expire(HashedWheelTimer.java:694)
+	at io.netty.util.HashedWheelTimer$HashedWheelBucket.expireTimeouts(HashedWheelTimer.java:781)
+	at io.netty.util.HashedWheelTimer$Worker.run(HashedWheelTimer.java:494)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.08:34:28.599 [HikariCP housekeeper] WARN  HikariPool             - HikariCP - Thread starvation or clock leap detected (housekeeper delta=6h8m5s867ms579µs100ns).
+25-12-26.10:05:06.466 [http-nio-8090-exec-3] WARN  Request                - Creating the temporary upload location [C:\Users\96972\AppData\Local\Temp\tomcat.8090.12935740783875496969\work\Tomcat\localhost\ROOT] as it is required by the servlet [dispatcherServlet]
+25-12-26.10:05:12.098 [http-nio-8090-exec-3] INFO  TextSplitter           - Splitting up document into 436 chunks.
+25-12-26.10:08:04.473 [http-nio-8090-exec-4] INFO  TextSplitter           - Splitting up document into 436 chunks.
+25-12-26.10:19:03.829 [http-nio-8090-exec-9] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.10:19:06.016 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.10:19:06.025 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.10:19:14.334 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 29600 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.10:19:14.340 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.10:19:16.694 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.10:19:16.702 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.10:19:16.805 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 45 ms. Found 0 Redis repository interfaces.
+25-12-26.10:19:19.389 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.10:19:19.427 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.10:19:19.433 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.10:19:19.434 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.10:19:19.776 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.10:19:19.776 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 5294 ms
+25-12-26.10:19:21.322 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.10:19:21.766 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@2e0652ab
+25-12-26.10:19:21.771 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.10:19:24.301 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.10:19:25.222 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.10:19:25.566 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.10:19:27.527 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.10:19:27.554 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.10:19:27.576 [main            ] INFO  Application            - Started Application in 15.335 seconds (process running for 17.649)
+25-12-26.10:19:30.609 [http-nio-8090-exec-2] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.10:19:30.610 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.10:19:30.613 [http-nio-8090-exec-2] INFO  DispatcherServlet      - Completed initialization in 3 ms
+25-12-26.10:19:55.234 [http-nio-8090-exec-4] INFO  TextSplitter           - Splitting up document into 436 chunks.
+25-12-26.10:33:17.331 [http-nio-8090-exec-5] WARN  DefaultHandlerExceptionResolver - Resolved [org.springframework.web.context.request.async.AsyncRequestTimeoutException]
+25-12-26.10:33:19.461 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.10:33:19.464 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.10:33:25.081 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 19112 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.10:33:25.083 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.10:33:25.839 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.10:33:25.842 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.10:33:25.872 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+25-12-26.10:33:26.670 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.10:33:26.681 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.10:33:26.681 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.10:33:26.681 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.10:33:26.796 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.10:33:26.796 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1658 ms
+25-12-26.10:33:27.289 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.10:33:27.421 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@2faf6e4a
+25-12-26.10:33:27.423 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.10:33:28.123 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.10:33:28.421 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.10:33:28.542 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.10:33:29.193 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.10:33:29.201 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.10:33:29.209 [main            ] INFO  Application            - Started Application in 4.923 seconds (process running for 5.838)
+25-12-26.10:33:32.743 [http-nio-8090-exec-5] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.10:33:32.744 [http-nio-8090-exec-5] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.10:33:32.750 [http-nio-8090-exec-5] INFO  DispatcherServlet      - Completed initialization in 6 ms
+25-12-26.10:33:32.896 [http-nio-8090-exec-5] INFO  OllamaAiServiceImpl    - RAG 生成开始, message: 据史料记载，唐太宗征讨辽东时，掳得少数民族百姓一万四千口，按例当分赏将士，“上愍（同‘悯’）其父子夫妇离散，命有司平其直（值），悉以钱布赎为民”。此外，众多少数民族将领也获得唐太宗重用，他们或成为驸马，或被赐予李姓。这主要反映了唐太宗
+25-12-26.10:33:33.813 [http-nio-8090-exec-5] INFO  OllamaAiServiceImpl    - messages: [UserMessage{content='据史料记载，唐太宗征讨辽东时，掳得少数民族百姓一万四千口，按例当分赏将士，“上愍（同‘悯’）其父子夫妇离散，命有司平其直（值），悉以钱布赎为民”。此外，众多少数民族将领也获得唐太宗重用，他们或成为驸马，或被赐予李姓。这主要反映了唐太宗', properties={}, messageType=USER}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    11．（2024·广东茂名·一模）唐代宗大历时，每年自江南北调的粮食达一百一十万石，太湖地区所提供的就达二十至三十万石。据此知，这一时期（    ）
+
+    A．江南地区经济发展	B．经济重心南移完成
+
+    C．北方战乱频繁发生	D．政府赋税徭役较轻
+
+    12．（2024·广东佛山·一模）魏晋以来选拔官员的制度在开皇年间被废除，以考试选士的方式代之。材料中“开皇”所指的统治者是（    ）
+
+    A．汉武帝刘彻	B．隋文帝杨坚
+
+    C．唐玄宗李隆基	D．明太祖朱元璋
+
+    13．（2024·广东阳江·一模）皮日休在《汴河铭》写道：“隋之疏淇、汴，凿太行，在隋之民不胜其害也，在唐之民不胜其利也。”他评论的是（    ）
+
+    A．大运河的开通	B．开皇之治	C．隋朝的统一	D．安史之乱
+
+    14．（2023·广东佛山·一模）如表摘自某书的目录。与“黄金年代”有关的是（    ）
+
+    |<p>百废待兴（公元618-683年）</p><p>篡位、叛乱与腐败（公元684-712年）</p><p>黄金年代（公元713-755年）</p><p>动荡时期（公元756--804年）</p><p>恢复时期（公元805-860年）</p>|
+    | :- |
+
+    A．光武中兴	B．开皇之治	C．贞观之治	D．开元盛世
+
+    15．（2024·广东佛山·一模）魏征反对“法无定科，任情以轻重”，受到唐太宗的赞许。戴胄以“法者国家所以布大信于天下”为理由，反对唐太宗有时以私情己见断狱，唐太宗对此予以嘉纳。这说明唐太宗（    ）
+
+    A．虚心纳谏	B．以民为本	C．勤于政事	D．选贤任能
+
+    16．（2024·广东湛江·一模）以下两首诗歌反映了唐朝（    ）
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    62．（2024·广东阳江·一模）清朝前期，“广州十三行”从欧洲进口画纸，雇佣中国画师，绘制了大批具有西方写实风格的动植物画，出口到欧洲各国并得到高度认可。这说明当时（    ）
+
+    A．清朝实行文化专制	B．中国科技领先世界
+
+    C．出现崇洋逐新趋向	D．中外经济保持联系
+
+    63．（2024·广东佛山·一模）今四川康定，三国蜀汉称“打箭炉”，唐宋属吐蕃；元置宜抚司；明置宣慰司；清光绪三十四年改设康定府。这一趋势反映了（    ）
+
+    A．地方管理因地制宜	B．西域地区得到有效治理
+
+    C．君主专制不断强化	D．统一多民族国家的巩固
+
+    64．（2024·广东湛江·一模）清代学者谢济世注《大学》，从《礼记》本，不从朱熹《四书章句集注》本，被认为犯禁。雍正帝认为他借注经发泄对皇帝的怨恨，犯的是悖逆大罪。据此可知，雍正帝的这一看法源于（    ）
+
+    A．解决民族矛盾的需要	B．国家反腐倡廉的需要
+
+    C．推行教育文化的需要	D．加强思想控制的需要
+
+    65．（2024·广东湛江·一模）下图中的数据反映了清朝中期（    ）
+
+    A．中国经济总量居世界首位	B．人口增长使人地矛盾突出
+
+    C．农业生产推动手工业发展	D．农村地区出现工商业市镇  
+    ![C:\Users\DELL\AppData\Local\Temp\ksohtml18200\wps1.
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    33．（2024·广东阳江·一模）元代专门设置站户负责驿站事务，为过往的使臣提供马匹、食物等，中原汉地的驿站由 汉族充任站户，而草原地区的站户由牧民担任，东北森林、冰雪地带的驿站则用狗站。这反映了元朝驿站（    ）
+
+    A．与市场联系紧密		B．促进了民族交融
+
+    C．管理方式很灵活		D．带动了经济发展
+
+    34．（2024·广东阳江·一模）据史料记载，宋代帝王“日阅三卷”，以至乡童“朝诵暮弦”，时人甚至有“人生至乐无如读书”的说法。由此可见，宋代（    ）
+
+    A．形成了“重文”的社会风气	B．儒家思想开始受到推崇
+
+    C．地方治理重点在文化教育	D．国家教育体制十分完备
+
+    35．（2024·广东佛山·一模）元朝时，船工和水手将海洋气象、潮汐规律编成口诀进行预报，对海域水文地理进行勘察记录，确立导航制。这表明当时（    ）
+
+    A．能准确预报天气变化	B．元朝疆域得到了扩展
+
+    C．注重航海经验的总结	D．指南针已经广泛应用
+
+    36．（2024·广东肇庆·一模）《史记·货殖列传》中记载：“关中之地，于天下三分之一，而人众不过什三。然量其富，什居其六。”自唐朝以后，出现了“今赋出天下，江南居十九”的现象。材料反映了（    ）
+
+    A．关中之地商品经济繁荣	B．江南自然条件的优越
+
+    C．南北双方经济类型不同	D．古代经济重心的南移
+
+    37．（2024·广东广州·一模）下图为小史同学为自己的历史课堂笔记本编制的目录（部分），该目录反映的时代特征是（    ）
+
+    |<p>辽、西夏与北宋的并立</p><p>金与南宋的对峙</p><p>蒙古族的兴起与元朝的建立</p><p>元朝的统治</p>|
+    | :- |
+
+    A．文化繁荣昌盛	B．民族关系发展
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    29．（2024·广东湛江·一模）宋仁宗在庆历三年（1043年）的诏令中指出，圩田“能御水旱”。范仲淹也认为，“（圩田）旱则开闸引江水之利，潦则闭闸拒江水之害。旱涝不及，为农美利”。据此可知，江南地区圩田的发展（    ）
+
+    A．破坏了生态平衡	B．导致了税收锐减
+
+    C．带来了交通便利	D．促进了农业发展
+
+    30．（2024·广东江门·一模）北宋167年间科举所取文士合计60035名，平均每年360人。这一数值约为唐代的5倍，元代的30倍，明代4倍，清代的3．4倍。而武举共取士868名，年均5人。造就宋代该现象出现的原因是（      ）
+
+    A．分裂割据局面得以结束	B．实行重文轻武治国政策
+
+    C．科举考试制度十分完善	D．政府重视行政效率提升
+
+    31．（2024·广东珠海·一模）澶渊之盟后，宋、辽分别在沿边地区陆续开放多处榷场（由官府主导控制的对外贸易市场）互市贸易，此后双方百年间不再有大规模战争。这说明榷场的设立（    ）
+
+    A．扩大了宋朝统治区域	B．推动了朝贡贸易发展
+
+    C．改变了政权并立局面	D．加强了宋辽经济联系
+
+    32．（2024·广东深圳·一模）中国古代中原王朝是立足于东亚的农业大国，汉唐农业帝国的立国态势是“头枕三河、面向西北（草原）”，但是到了宋代、特别是南宋，其立国态势一变而为“头枕东南，面向海洋”。宋代的这一变化是基于 （    ）
+
+    A．丝绸之路的兴起	B．农耕经济的势微
+
+    C．中央集权的发展	D．民族政权的对峙
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    20．（2024·广东惠州·一模）忽必烈即位初期，委派重臣以中书省官“行某处省事”名义，到地方行使中书省职权，后来行省逐渐由临时性的中央派出机构定型为常设的地方一级行政机构。但仍长期保留着派出机构的性质。据此可知（    ）
+
+    A．行省不是法定的地方行政机构	B．行省权力具有大而不专特点
+
+    C．行省制度适应了国家治理需要	D．元朝边疆治理与内地一体化
+
+    21．（2024·广东肇庆·一模）元朝规定：各行省的重大民政事务必须呈报中书省，军政要务则需呈报枢密院。没有来自中央的诏旨，行省官员不能更改赋税征收制度，不得调动军队。这体现行省制度（    ）
+
+    A．加强了中央集权	B．削弱了丞相权力
+
+    C．监察了地方官吏	D．助长了地方割地
+
+    22．（2024·广东惠州·一模）《辽史》记载：“（辽圣宗）以重九登高于高水南阜，祭天。赐从臣命妇菊花酒。”根据材料中的现象可知（      ）
+
+    A．北方民族交融趋势加强	B．黄河流域被契丹人占领
+
+    C．辽朝诗词歌赋十分兴盛	D．南宋朝廷偏安江南一隅
+
+    23．（2024·广东佛山·一模）下表所示为宋元时期契丹族使用的鸡冠壶，其形制的变化反映了（    ）
+
+    |||
+    | :-: | :-: |
+    |<p>早期的鸡冠壶。壶体扁圆，壶上的孔可交叉</p><p>捆扎将壶体牢牢地固定在马身后侧。</p>|<p>后期的鸡冠壶。壶体为圆体，穿孔式逐渐</p><p>转变为提梁式，方便农耕时使用。</p>|
+
+    A．民族交融进一步发展	B．生活方式根本变化
+
+    C．经济重心已完成南移	D．制瓷工艺高度发达
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    24．（2024·广东湛江·一模）1260年，元朝首先开辟了自燕京（今北京市）至开平府（今内蒙古正蓝旗东）和开平府至京兆（今陕西西安）两条路线，“每十里或十五里、二十五里，则设一（急递）铺”，这（    ）
+
+    A．有利于政令通行	B．便利了粮食运输
+
+    C．有利于地方分权	D．便利了海外贸易
+
+    25．（2024·广东潮州·一模）元世祖时，朝廷每年征收1211万余石税粮，其中449万石来自江浙行省，115万石来自江西行省，84万石来自湖广行省。元世祖还令人疏通、开凿运河，把江南的杭州与北方的大都用南北大运河连通。这表明（    ）
+
+    A．行省制度日益完善	B．赋税制度比较混乱
+
+    C．南方成为经济重心	D．朝廷赋税不断加重
+
+    26．（2024·广东潮州·一模）宋初规定，府州的公文要在辖境内颁行，必须由长官与通判共同签押。例如，知府或知州“无得擅断，徒、杖刑以下，听与通判官等，量罪区分”。这种做法旨在（    ）
+
+    A．加强对地方的控制	B．防止武将专权
+
+    C．减轻政府财政负担	D．强化司法监管
+
+    27．（2024·广东广州·一模）如表为北宋熙宁九年（1076年）赋粮南方及北方所占比例，表格信息说明（    ）
+
+    |单位|总计|北方|南方|南方所占比例|
+    | :- | :- | :- | :- | :- |
+    |贯、石、匹、两|10018153|4414841|5603312|55．96%|
+
+    A．黄河流域战乱频繁	B．文化重心开始南移
+
+    C．南方地区地位重要	D．北民南迁速度加快
+
+    28．（2024·广东佛山·一模）北宋的皇家林苑，每年三月一日至四月八日，都会对外开放，“许士庶游行”，“其在京官司（即政府部门），不妨公事，任便宴游”。这表明，北宋（      ）
+
+    A．都市人口众多	B．官民自由平等	C．中央集权加强	D．社会氛围宽松
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    ||相关记录|资料来源|
+    | :- | :- | :- |
+    |献礼官员|（宋）命户部郎中使契丹，送大行皇帝遗留礼物。契丹遣工部尚书以隆绪遗留物来献。夏殿前太尉、副使枢密直学士奉遗进礼物。|《宋会要辑稿·蕃夷二·辽下》《续资治通鉴长编·仁宗》《金史·交聘表》|
+    |献礼物类|<p>（宋真宗遗赠辽朝）金饰玳瑁饮食灌器、琥珀杯、白玉翠石茶器、御酒、名果。</p><p>（辽朝赠宋）玉钏、琥珀、璎珞、玛瑙瓶盘、良马。</p>|《宋会要辑稿蕃夷二·辽下》|
+
+    A．各政权的献礼活动均由六部负责操办	B．良种马在宋朝时首次由辽朝引入中国
+
+    C．宋与辽、金、西夏存在友好交流互动	D．澶渊之盟与绍兴和议带来了永久和平
+
+    47．（2024·广东汕尾·一模）“北逾阴山，西极流沙，东尽辽左，南越海表……汉唐极盛之际不及焉。”是对我国古代某一朝代统治疆域的描述。下列疆域示意图中与该描述相符的是（    ）
+
+    A．	B．
+
+    C．	D．
+
+    **考点3  明清时期：统一多民族国家的巩固与社会危机![ref2]**
+
+    48．（2024·广东惠州·一模）如表。明代科学家宋应星的著作《天工开物》所引用书目统计表（节选）。据此可知，《天工开物》（    ）
+
+    |书名|被引用篇名|书名|被引用篇名|
+    | :- | :- | :- | :- |
+    |《诗经》|秦风、大雅、周颂|《史记》|孝武本纪、平准书|
+    |《论语》|乡党|《后汉书》|吴祐传、孟尝传|
+    |《孟子》|告子下|《本草纲目》|卷八，九，十，十一、……|
+
+    A．对古代农业进行了总结	B．包含各个领域的内容
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    C．汲取了中华文明的精华	D．在世界范围广泛传播
+
+    49．（2024·广东惠州·一模）军机处设立之后，每日折奏多者至五六十件，年终十二月二十日为最末之一日，折奏为多至百余件，或明发上谕，或廷寄，皆于当天办完，未有压搁至一日者。这表明军机处（    ）
+
+    A．成为中央决策机构	B．行政办事效率较高
+
+    C．行政程序非常繁琐	D．保密意识极具强烈
+
+    50．（2024·广东惠州·一模）根据以下的两则不同类型的材料，可推知（      ）
+
+    |文字材料|清军平定大、小和卓叛乱图|
+    | :-: | :-: |
+    |<p>回部上层贵族大、小和卓发动叛乱。隆皇帝下令调兵讨伐，并宣布只擒拿大、小和卓，各族人民皆为无罪之人，不会株连。在维吾尔等族人民的支持下，清军经过两年战斗，平定了这场分裂祖国的叛乱。</p><p>——摘自部编版七年级历史（下册）</p>||
+    A．乾隆率军平定了大小和兄弟叛乱	B．清朝军队阵容齐整纪律严明
+
+    C．清军讨伐叛乱时获得了全国支持	D．清军平定了西北地区的叛乱
+
+    51．（2024·广东惠州·一模）东南亚一带明朝政治威望极高。1405年明成祖封满刺加（今马来西亚）酋长为国王，暹罗（今泰国）发兵夺其印。1407年郑和到满剌加举行封王仪式，“是后暹罗莫政侵扰”。这表明（      ）
+
+    A．郑和下西洋主要为了宣扬明朝的国威	B．明朝是维护亚洲和平稳定的重要力量
+
+    C．郑和下西洋是人类航海史上伟大壮举	D．明朝的航海事业因为消耗过大而终止
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    52．（2024·广东湛江·一模）有学者认为：“明政府并不关心中外贸易发展状况，如何‘怀柔远人’，使‘四夷宾服，万国来朝’才是其最为重要的目标。”以下符合该学者观点的史实是（    ）
+
+    A．戚继光抗倭	B．郑成功收复台湾	C．郑和下西洋	D．平定准噶尔叛乱
+
+    53．（2024·广东湛江·一模）宋元时期，虽然有零星自画像传世，但多将人物融入山水背景或群像之中。明清时期，自画像中的人物大多从背景中独立出来，突出展现了眼睛、额头、皱纹和老年斑等面部特征。自画像风格的变化，折射出明清时期（    ）
+
+    A．个性发展的价值追求	B．阶级矛盾不断加剧
+
+    C．趋于成熟的绘画艺术	D．社会氛围日趋保守
+
+    54．（2024·广东湛江·一模）1754年，在改建承德避暑山庄的丽正门时，乾隆皇帝命人用满、蒙、汉、维、藏五种文字题写匾额，以体现自己所主张的“以昭国家一统同文之盛”的文化政策。这表明，乾隆皇帝（    ）
+
+    A．精通多种民族语言	B．具有社会危机意识
+
+    C．推行文化专制政策	D．注重维护国家统一
+
+    55．（2024·广东潮州·一模）下图为第一历史档案馆保存的康熙皇帝演算数学的草稿纸。据此可知，当时（    ）
+
+    《圣祖算草》影印图
+
+    A．西方科学传入中国	B．传统科技遭遇困境
+
+    C．闭关锁国政策松动	D．统治危机初步显现
+
+    56．（2024·广东潮州·一模）明朝在笞、杖、徒、流、死传统五刑外，增加了充军、枭令、夷族、刺字、凌迟等刑，不仅使传统的肉刑复活，而且将五代以来最残酷的凌迟入律。明朝刑罚种类的增加反映了（    ）
+
+    A．社会生活失去了活力	B．传统礼教作用削弱
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    6．（2024·广东潮州·一模）唐朝初年，朝廷奖励军功，一些功臣武将进入决策阶层，充任宰相，如李靖、李勤、侯君集等，形成“出将入相”的现象。同时，一些高阶文官往往被任命为行军总管，指挥大军出征，形成“卿相统兵”的现象。这（    ）
+
+    A．提高了军事指挥效率	B．促进了国家统一局面出现
+
+    C．维系了朝廷统兵之权	D．影响了科举制的正常运行
+
+    7．（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）
+
+    A．战略位置很重要	B．商业贸易发达	C．是北方经济中心	D．文化繁荣兴盛
+
+    8．（2024·广东湛江·一模）“画圣”吴道子的《送子天王图》吸收了西域的画法，用炽热流动的线型来塑造人物与表达情趣。在色彩上，也吸收了印度佛教艺术的“着重色”。这体现了唐朝（    ）
+
+    A．中外交流的频繁	B．社会的繁荣开放
+
+    C．文化的兼容并包	D．民族关系的和睦
+
+    9．（2024·广东珠海·一模）唐朝孟郊有名句：“春风得意马蹄疾，一日看尽长安花。”描述了他登科后骑着马在京城游街时志得意满的情景。与此相关的制度是（    ）
+
+    A．世袭制	B．分封制	C．推恩令	D．科举制
+
+    10．（2024·广东·一模）题7图是三彩男装女立俑，女着男装是唐代女子服饰的一大特点。这印证了唐朝（    ）
+
+    A．社会风气开放	B．绘画名家辈出
+
+    C．都市商业繁荣	D．对外贸易发达
+', properties={}, messageType=SYSTEM}]
+25-12-26.10:36:45.270 [http-nio-8090-exec-7] INFO  OllamaAiServiceImpl    - RAG 生成开始, message: 据史料记载，唐太宗征讨辽东时，掳得少数民族百姓一万四千口，按例当分赏将士，“上愍（同‘悯’）其父子夫妇离散，命有司平其直（值），悉以钱布赎为民”。此外，众多少数民族将领也获得唐太宗重用，他们或成为驸马，或被赐予李姓。这主要反映了唐太宗
+25-12-26.10:36:45.573 [http-nio-8090-exec-7] INFO  OllamaAiServiceImpl    - messages: [UserMessage{content='据史料记载，唐太宗征讨辽东时，掳得少数民族百姓一万四千口，按例当分赏将士，“上愍（同‘悯’）其父子夫妇离散，命有司平其直（值），悉以钱布赎为民”。此外，众多少数民族将领也获得唐太宗重用，他们或成为驸马，或被赐予李姓。这主要反映了唐太宗', properties={}, messageType=USER}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    11．（2024·广东茂名·一模）唐代宗大历时，每年自江南北调的粮食达一百一十万石，太湖地区所提供的就达二十至三十万石。据此知，这一时期（    ）
+
+    A．江南地区经济发展	B．经济重心南移完成
+
+    C．北方战乱频繁发生	D．政府赋税徭役较轻
+
+    12．（2024·广东佛山·一模）魏晋以来选拔官员的制度在开皇年间被废除，以考试选士的方式代之。材料中“开皇”所指的统治者是（    ）
+
+    A．汉武帝刘彻	B．隋文帝杨坚
+
+    C．唐玄宗李隆基	D．明太祖朱元璋
+
+    13．（2024·广东阳江·一模）皮日休在《汴河铭》写道：“隋之疏淇、汴，凿太行，在隋之民不胜其害也，在唐之民不胜其利也。”他评论的是（    ）
+
+    A．大运河的开通	B．开皇之治	C．隋朝的统一	D．安史之乱
+
+    14．（2023·广东佛山·一模）如表摘自某书的目录。与“黄金年代”有关的是（    ）
+
+    |<p>百废待兴（公元618-683年）</p><p>篡位、叛乱与腐败（公元684-712年）</p><p>黄金年代（公元713-755年）</p><p>动荡时期（公元756--804年）</p><p>恢复时期（公元805-860年）</p>|
+    | :- |
+
+    A．光武中兴	B．开皇之治	C．贞观之治	D．开元盛世
+
+    15．（2024·广东佛山·一模）魏征反对“法无定科，任情以轻重”，受到唐太宗的赞许。戴胄以“法者国家所以布大信于天下”为理由，反对唐太宗有时以私情己见断狱，唐太宗对此予以嘉纳。这说明唐太宗（    ）
+
+    A．虚心纳谏	B．以民为本	C．勤于政事	D．选贤任能
+
+    16．（2024·广东湛江·一模）以下两首诗歌反映了唐朝（    ）
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    62．（2024·广东阳江·一模）清朝前期，“广州十三行”从欧洲进口画纸，雇佣中国画师，绘制了大批具有西方写实风格的动植物画，出口到欧洲各国并得到高度认可。这说明当时（    ）
+
+    A．清朝实行文化专制	B．中国科技领先世界
+
+    C．出现崇洋逐新趋向	D．中外经济保持联系
+
+    63．（2024·广东佛山·一模）今四川康定，三国蜀汉称“打箭炉”，唐宋属吐蕃；元置宜抚司；明置宣慰司；清光绪三十四年改设康定府。这一趋势反映了（    ）
+
+    A．地方管理因地制宜	B．西域地区得到有效治理
+
+    C．君主专制不断强化	D．统一多民族国家的巩固
+
+    64．（2024·广东湛江·一模）清代学者谢济世注《大学》，从《礼记》本，不从朱熹《四书章句集注》本，被认为犯禁。雍正帝认为他借注经发泄对皇帝的怨恨，犯的是悖逆大罪。据此可知，雍正帝的这一看法源于（    ）
+
+    A．解决民族矛盾的需要	B．国家反腐倡廉的需要
+
+    C．推行教育文化的需要	D．加强思想控制的需要
+
+    65．（2024·广东湛江·一模）下图中的数据反映了清朝中期（    ）
+
+    A．中国经济总量居世界首位	B．人口增长使人地矛盾突出
+
+    C．农业生产推动手工业发展	D．农村地区出现工商业市镇  
+    ![C:\Users\DELL\AppData\Local\Temp\ksohtml18200\wps1.
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    33．（2024·广东阳江·一模）元代专门设置站户负责驿站事务，为过往的使臣提供马匹、食物等，中原汉地的驿站由 汉族充任站户，而草原地区的站户由牧民担任，东北森林、冰雪地带的驿站则用狗站。这反映了元朝驿站（    ）
+
+    A．与市场联系紧密		B．促进了民族交融
+
+    C．管理方式很灵活		D．带动了经济发展
+
+    34．（2024·广东阳江·一模）据史料记载，宋代帝王“日阅三卷”，以至乡童“朝诵暮弦”，时人甚至有“人生至乐无如读书”的说法。由此可见，宋代（    ）
+
+    A．形成了“重文”的社会风气	B．儒家思想开始受到推崇
+
+    C．地方治理重点在文化教育	D．国家教育体制十分完备
+
+    35．（2024·广东佛山·一模）元朝时，船工和水手将海洋气象、潮汐规律编成口诀进行预报，对海域水文地理进行勘察记录，确立导航制。这表明当时（    ）
+
+    A．能准确预报天气变化	B．元朝疆域得到了扩展
+
+    C．注重航海经验的总结	D．指南针已经广泛应用
+
+    36．（2024·广东肇庆·一模）《史记·货殖列传》中记载：“关中之地，于天下三分之一，而人众不过什三。然量其富，什居其六。”自唐朝以后，出现了“今赋出天下，江南居十九”的现象。材料反映了（    ）
+
+    A．关中之地商品经济繁荣	B．江南自然条件的优越
+
+    C．南北双方经济类型不同	D．古代经济重心的南移
+
+    37．（2024·广东广州·一模）下图为小史同学为自己的历史课堂笔记本编制的目录（部分），该目录反映的时代特征是（    ）
+
+    |<p>辽、西夏与北宋的并立</p><p>金与南宋的对峙</p><p>蒙古族的兴起与元朝的建立</p><p>元朝的统治</p>|
+    | :- |
+
+    A．文化繁荣昌盛	B．民族关系发展
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    29．（2024·广东湛江·一模）宋仁宗在庆历三年（1043年）的诏令中指出，圩田“能御水旱”。范仲淹也认为，“（圩田）旱则开闸引江水之利，潦则闭闸拒江水之害。旱涝不及，为农美利”。据此可知，江南地区圩田的发展（    ）
+
+    A．破坏了生态平衡	B．导致了税收锐减
+
+    C．带来了交通便利	D．促进了农业发展
+
+    30．（2024·广东江门·一模）北宋167年间科举所取文士合计60035名，平均每年360人。这一数值约为唐代的5倍，元代的30倍，明代4倍，清代的3．4倍。而武举共取士868名，年均5人。造就宋代该现象出现的原因是（      ）
+
+    A．分裂割据局面得以结束	B．实行重文轻武治国政策
+
+    C．科举考试制度十分完善	D．政府重视行政效率提升
+
+    31．（2024·广东珠海·一模）澶渊之盟后，宋、辽分别在沿边地区陆续开放多处榷场（由官府主导控制的对外贸易市场）互市贸易，此后双方百年间不再有大规模战争。这说明榷场的设立（    ）
+
+    A．扩大了宋朝统治区域	B．推动了朝贡贸易发展
+
+    C．改变了政权并立局面	D．加强了宋辽经济联系
+
+    32．（2024·广东深圳·一模）中国古代中原王朝是立足于东亚的农业大国，汉唐农业帝国的立国态势是“头枕三河、面向西北（草原）”，但是到了宋代、特别是南宋，其立国态势一变而为“头枕东南，面向海洋”。宋代的这一变化是基于 （    ）
+
+    A．丝绸之路的兴起	B．农耕经济的势微
+
+    C．中央集权的发展	D．民族政权的对峙
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    20．（2024·广东惠州·一模）忽必烈即位初期，委派重臣以中书省官“行某处省事”名义，到地方行使中书省职权，后来行省逐渐由临时性的中央派出机构定型为常设的地方一级行政机构。但仍长期保留着派出机构的性质。据此可知（    ）
+
+    A．行省不是法定的地方行政机构	B．行省权力具有大而不专特点
+
+    C．行省制度适应了国家治理需要	D．元朝边疆治理与内地一体化
+
+    21．（2024·广东肇庆·一模）元朝规定：各行省的重大民政事务必须呈报中书省，军政要务则需呈报枢密院。没有来自中央的诏旨，行省官员不能更改赋税征收制度，不得调动军队。这体现行省制度（    ）
+
+    A．加强了中央集权	B．削弱了丞相权力
+
+    C．监察了地方官吏	D．助长了地方割地
+
+    22．（2024·广东惠州·一模）《辽史》记载：“（辽圣宗）以重九登高于高水南阜，祭天。赐从臣命妇菊花酒。”根据材料中的现象可知（      ）
+
+    A．北方民族交融趋势加强	B．黄河流域被契丹人占领
+
+    C．辽朝诗词歌赋十分兴盛	D．南宋朝廷偏安江南一隅
+
+    23．（2024·广东佛山·一模）下表所示为宋元时期契丹族使用的鸡冠壶，其形制的变化反映了（    ）
+
+    |||
+    | :-: | :-: |
+    |<p>早期的鸡冠壶。壶体扁圆，壶上的孔可交叉</p><p>捆扎将壶体牢牢地固定在马身后侧。</p>|<p>后期的鸡冠壶。壶体为圆体，穿孔式逐渐</p><p>转变为提梁式，方便农耕时使用。</p>|
+
+    A．民族交融进一步发展	B．生活方式根本变化
+
+    C．经济重心已完成南移	D．制瓷工艺高度发达
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    24．（2024·广东湛江·一模）1260年，元朝首先开辟了自燕京（今北京市）至开平府（今内蒙古正蓝旗东）和开平府至京兆（今陕西西安）两条路线，“每十里或十五里、二十五里，则设一（急递）铺”，这（    ）
+
+    A．有利于政令通行	B．便利了粮食运输
+
+    C．有利于地方分权	D．便利了海外贸易
+
+    25．（2024·广东潮州·一模）元世祖时，朝廷每年征收1211万余石税粮，其中449万石来自江浙行省，115万石来自江西行省，84万石来自湖广行省。元世祖还令人疏通、开凿运河，把江南的杭州与北方的大都用南北大运河连通。这表明（    ）
+
+    A．行省制度日益完善	B．赋税制度比较混乱
+
+    C．南方成为经济重心	D．朝廷赋税不断加重
+
+    26．（2024·广东潮州·一模）宋初规定，府州的公文要在辖境内颁行，必须由长官与通判共同签押。例如，知府或知州“无得擅断，徒、杖刑以下，听与通判官等，量罪区分”。这种做法旨在（    ）
+
+    A．加强对地方的控制	B．防止武将专权
+
+    C．减轻政府财政负担	D．强化司法监管
+
+    27．（2024·广东广州·一模）如表为北宋熙宁九年（1076年）赋粮南方及北方所占比例，表格信息说明（    ）
+
+    |单位|总计|北方|南方|南方所占比例|
+    | :- | :- | :- | :- | :- |
+    |贯、石、匹、两|10018153|4414841|5603312|55．96%|
+
+    A．黄河流域战乱频繁	B．文化重心开始南移
+
+    C．南方地区地位重要	D．北民南迁速度加快
+
+    28．（2024·广东佛山·一模）北宋的皇家林苑，每年三月一日至四月八日，都会对外开放，“许士庶游行”，“其在京官司（即政府部门），不妨公事，任便宴游”。这表明，北宋（      ）
+
+    A．都市人口众多	B．官民自由平等	C．中央集权加强	D．社会氛围宽松
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    ||相关记录|资料来源|
+    | :- | :- | :- |
+    |献礼官员|（宋）命户部郎中使契丹，送大行皇帝遗留礼物。契丹遣工部尚书以隆绪遗留物来献。夏殿前太尉、副使枢密直学士奉遗进礼物。|《宋会要辑稿·蕃夷二·辽下》《续资治通鉴长编·仁宗》《金史·交聘表》|
+    |献礼物类|<p>（宋真宗遗赠辽朝）金饰玳瑁饮食灌器、琥珀杯、白玉翠石茶器、御酒、名果。</p><p>（辽朝赠宋）玉钏、琥珀、璎珞、玛瑙瓶盘、良马。</p>|《宋会要辑稿蕃夷二·辽下》|
+
+    A．各政权的献礼活动均由六部负责操办	B．良种马在宋朝时首次由辽朝引入中国
+
+    C．宋与辽、金、西夏存在友好交流互动	D．澶渊之盟与绍兴和议带来了永久和平
+
+    47．（2024·广东汕尾·一模）“北逾阴山，西极流沙，东尽辽左，南越海表……汉唐极盛之际不及焉。”是对我国古代某一朝代统治疆域的描述。下列疆域示意图中与该描述相符的是（    ）
+
+    A．	B．
+
+    C．	D．
+
+    **考点3  明清时期：统一多民族国家的巩固与社会危机![ref2]**
+
+    48．（2024·广东惠州·一模）如表。明代科学家宋应星的著作《天工开物》所引用书目统计表（节选）。据此可知，《天工开物》（    ）
+
+    |书名|被引用篇名|书名|被引用篇名|
+    | :- | :- | :- | :- |
+    |《诗经》|秦风、大雅、周颂|《史记》|孝武本纪、平准书|
+    |《论语》|乡党|《后汉书》|吴祐传、孟尝传|
+    |《孟子》|告子下|《本草纲目》|卷八，九，十，十一、……|
+
+    A．对古代农业进行了总结	B．包含各个领域的内容
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    C．汲取了中华文明的精华	D．在世界范围广泛传播
+
+    49．（2024·广东惠州·一模）军机处设立之后，每日折奏多者至五六十件，年终十二月二十日为最末之一日，折奏为多至百余件，或明发上谕，或廷寄，皆于当天办完，未有压搁至一日者。这表明军机处（    ）
+
+    A．成为中央决策机构	B．行政办事效率较高
+
+    C．行政程序非常繁琐	D．保密意识极具强烈
+
+    50．（2024·广东惠州·一模）根据以下的两则不同类型的材料，可推知（      ）
+
+    |文字材料|清军平定大、小和卓叛乱图|
+    | :-: | :-: |
+    |<p>回部上层贵族大、小和卓发动叛乱。隆皇帝下令调兵讨伐，并宣布只擒拿大、小和卓，各族人民皆为无罪之人，不会株连。在维吾尔等族人民的支持下，清军经过两年战斗，平定了这场分裂祖国的叛乱。</p><p>——摘自部编版七年级历史（下册）</p>||
+    A．乾隆率军平定了大小和兄弟叛乱	B．清朝军队阵容齐整纪律严明
+
+    C．清军讨伐叛乱时获得了全国支持	D．清军平定了西北地区的叛乱
+
+    51．（2024·广东惠州·一模）东南亚一带明朝政治威望极高。1405年明成祖封满刺加（今马来西亚）酋长为国王，暹罗（今泰国）发兵夺其印。1407年郑和到满剌加举行封王仪式，“是后暹罗莫政侵扰”。这表明（      ）
+
+    A．郑和下西洋主要为了宣扬明朝的国威	B．明朝是维护亚洲和平稳定的重要力量
+
+    C．郑和下西洋是人类航海史上伟大壮举	D．明朝的航海事业因为消耗过大而终止
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    52．（2024·广东湛江·一模）有学者认为：“明政府并不关心中外贸易发展状况，如何‘怀柔远人’，使‘四夷宾服，万国来朝’才是其最为重要的目标。”以下符合该学者观点的史实是（    ）
+
+    A．戚继光抗倭	B．郑成功收复台湾	C．郑和下西洋	D．平定准噶尔叛乱
+
+    53．（2024·广东湛江·一模）宋元时期，虽然有零星自画像传世，但多将人物融入山水背景或群像之中。明清时期，自画像中的人物大多从背景中独立出来，突出展现了眼睛、额头、皱纹和老年斑等面部特征。自画像风格的变化，折射出明清时期（    ）
+
+    A．个性发展的价值追求	B．阶级矛盾不断加剧
+
+    C．趋于成熟的绘画艺术	D．社会氛围日趋保守
+
+    54．（2024·广东湛江·一模）1754年，在改建承德避暑山庄的丽正门时，乾隆皇帝命人用满、蒙、汉、维、藏五种文字题写匾额，以体现自己所主张的“以昭国家一统同文之盛”的文化政策。这表明，乾隆皇帝（    ）
+
+    A．精通多种民族语言	B．具有社会危机意识
+
+    C．推行文化专制政策	D．注重维护国家统一
+
+    55．（2024·广东潮州·一模）下图为第一历史档案馆保存的康熙皇帝演算数学的草稿纸。据此可知，当时（    ）
+
+    《圣祖算草》影印图
+
+    A．西方科学传入中国	B．传统科技遭遇困境
+
+    C．闭关锁国政策松动	D．统治危机初步显现
+
+    56．（2024·广东潮州·一模）明朝在笞、杖、徒、流、死传统五刑外，增加了充军、枭令、夷族、刺字、凌迟等刑，不仅使传统的肉刑复活，而且将五代以来最残酷的凌迟入律。明朝刑罚种类的增加反映了（    ）
+
+    A．社会生活失去了活力	B．传统礼教作用削弱
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    6．（2024·广东潮州·一模）唐朝初年，朝廷奖励军功，一些功臣武将进入决策阶层，充任宰相，如李靖、李勤、侯君集等，形成“出将入相”的现象。同时，一些高阶文官往往被任命为行军总管，指挥大军出征，形成“卿相统兵”的现象。这（    ）
+
+    A．提高了军事指挥效率	B．促进了国家统一局面出现
+
+    C．维系了朝廷统兵之权	D．影响了科举制的正常运行
+
+    7．（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）
+
+    A．战略位置很重要	B．商业贸易发达	C．是北方经济中心	D．文化繁荣兴盛
+
+    8．（2024·广东湛江·一模）“画圣”吴道子的《送子天王图》吸收了西域的画法，用炽热流动的线型来塑造人物与表达情趣。在色彩上，也吸收了印度佛教艺术的“着重色”。这体现了唐朝（    ）
+
+    A．中外交流的频繁	B．社会的繁荣开放
+
+    C．文化的兼容并包	D．民族关系的和睦
+
+    9．（2024·广东珠海·一模）唐朝孟郊有名句：“春风得意马蹄疾，一日看尽长安花。”描述了他登科后骑着马在京城游街时志得意满的情景。与此相关的制度是（    ）
+
+    A．世袭制	B．分封制	C．推恩令	D．科举制
+
+    10．（2024·广东·一模）题7图是三彩男装女立俑，女着男装是唐代女子服饰的一大特点。这印证了唐朝（    ）
+
+    A．社会风气开放	B．绘画名家辈出
+
+    C．都市商业繁荣	D．对外贸易发达
+', properties={}, messageType=SYSTEM}]
+25-12-26.10:38:14.898 [http-nio-8090-exec-8] INFO  OllamaAiServiceImpl    - RAG 生成开始, message: 每一题的答案是啥
+25-12-26.10:38:16.144 [http-nio-8090-exec-8] INFO  OllamaAiServiceImpl    - messages: [UserMessage{content='每一题的答案是啥', properties={}, messageType=USER}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    29．（2024·广东湛江·一模）宋仁宗在庆历三年（1043年）的诏令中指出，圩田“能御水旱”。范仲淹也认为，“（圩田）旱则开闸引江水之利，潦则闭闸拒江水之害。旱涝不及，为农美利”。据此可知，江南地区圩田的发展（    ）
+
+    A．破坏了生态平衡	B．导致了税收锐减
+
+    C．带来了交通便利	D．促进了农业发展
+
+    30．（2024·广东江门·一模）北宋167年间科举所取文士合计60035名，平均每年360人。这一数值约为唐代的5倍，元代的30倍，明代4倍，清代的3．4倍。而武举共取士868名，年均5人。造就宋代该现象出现的原因是（      ）
+
+    A．分裂割据局面得以结束	B．实行重文轻武治国政策
+
+    C．科举考试制度十分完善	D．政府重视行政效率提升
+
+    31．（2024·广东珠海·一模）澶渊之盟后，宋、辽分别在沿边地区陆续开放多处榷场（由官府主导控制的对外贸易市场）互市贸易，此后双方百年间不再有大规模战争。这说明榷场的设立（    ）
+
+    A．扩大了宋朝统治区域	B．推动了朝贡贸易发展
+
+    C．改变了政权并立局面	D．加强了宋辽经济联系
+
+    32．（2024·广东深圳·一模）中国古代中原王朝是立足于东亚的农业大国，汉唐农业帝国的立国态势是“头枕三河、面向西北（草原）”，但是到了宋代、特别是南宋，其立国态势一变而为“头枕东南，面向海洋”。宋代的这一变化是基于 （    ）
+
+    A．丝绸之路的兴起	B．农耕经济的势微
+
+    C．中央集权的发展	D．民族政权的对峙
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    62．（2024·广东阳江·一模）清朝前期，“广州十三行”从欧洲进口画纸，雇佣中国画师，绘制了大批具有西方写实风格的动植物画，出口到欧洲各国并得到高度认可。这说明当时（    ）
+
+    A．清朝实行文化专制	B．中国科技领先世界
+
+    C．出现崇洋逐新趋向	D．中外经济保持联系
+
+    63．（2024·广东佛山·一模）今四川康定，三国蜀汉称“打箭炉”，唐宋属吐蕃；元置宜抚司；明置宣慰司；清光绪三十四年改设康定府。这一趋势反映了（    ）
+
+    A．地方管理因地制宜	B．西域地区得到有效治理
+
+    C．君主专制不断强化	D．统一多民族国家的巩固
+
+    64．（2024·广东湛江·一模）清代学者谢济世注《大学》，从《礼记》本，不从朱熹《四书章句集注》本，被认为犯禁。雍正帝认为他借注经发泄对皇帝的怨恨，犯的是悖逆大罪。据此可知，雍正帝的这一看法源于（    ）
+
+    A．解决民族矛盾的需要	B．国家反腐倡廉的需要
+
+    C．推行教育文化的需要	D．加强思想控制的需要
+
+    65．（2024·广东湛江·一模）下图中的数据反映了清朝中期（    ）
+
+    A．中国经济总量居世界首位	B．人口增长使人地矛盾突出
+
+    C．农业生产推动手工业发展	D．农村地区出现工商业市镇  
+    ![C:\Users\DELL\AppData\Local\Temp\ksohtml18200\wps1.
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    |<p>宫词   其二十一</p><p>[唐]花蕊夫人徐氏</p><p>殿前宫女总纤腰，初学乘骑怯又娇。</p><p>上得马来才欲走，几回抛鞚抱鞍桥。</p>|<p>宫词一百首（节选）</p><p>[唐]王建</p><p>殿前铺设两边楼，寒食宫人步打球。</p><p>一半走来争跪拜，上棚先谢得头筹。</p>|
+    | :-: | :-: |
+
+    A．进入鼎盛时期	B．尚武风气盛行	C．民族关系和睦	D．社会风气开放
+
+    17．（2024·广东湛江·一模）《和贾舍人早朝大明宫之作》中的“九天阊阖开宫殿，万国衣冠（众多国家使臣）拜冕旒（唐朝天子）”，形象地描绘了唐代（    ）
+
+    A．战争纷扰频仍	B．民族关系融洽
+
+    C．对外交流频繁	D．经济繁荣发展
+
+    18．（2023·广东佛山·一模）下图为唐高宗章怀太子墓的壁画《马球图》，描绘了唐代宫廷中开展马球运动的场景。作为史料，该图可用于说明唐代（      ）
+
+    A．对外交往成效显著	B．宫廷生活奢靡无度
+
+    C．市民生活丰富多彩	D．社会风气刚劲豪迈
+
+    **考点2  辽宋夏金元时期：民族关系发展与社会变化**
+
+    19．（2024·广东惠州·一模）如下表，这说明（      ）
+
+    |内容|文献出处|作者|
+    | :- | :- | :- |
+    |楚越之地，地广人希（稀），饭稻羹鱼。成火耕而水耨……无积聚而多贫|《史记·货殖列传》|（西汉）司马迁|
+    |江南之为国盛矣……鱼盐杞梓之利，充仞八方：丝绵布帛之饶，覆衣天下|《宋书》|（南朝）沈约|
+
+    A．江南地区经济发展	B．北方地区战乱频繁
+
+    C．北方人口往南迁移	D．全国经济重心南移
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    20．（2024·广东惠州·一模）忽必烈即位初期，委派重臣以中书省官“行某处省事”名义，到地方行使中书省职权，后来行省逐渐由临时性的中央派出机构定型为常设的地方一级行政机构。但仍长期保留着派出机构的性质。据此可知（    ）
+
+    A．行省不是法定的地方行政机构	B．行省权力具有大而不专特点
+
+    C．行省制度适应了国家治理需要	D．元朝边疆治理与内地一体化
+
+    21．（2024·广东肇庆·一模）元朝规定：各行省的重大民政事务必须呈报中书省，军政要务则需呈报枢密院。没有来自中央的诏旨，行省官员不能更改赋税征收制度，不得调动军队。这体现行省制度（    ）
+
+    A．加强了中央集权	B．削弱了丞相权力
+
+    C．监察了地方官吏	D．助长了地方割地
+
+    22．（2024·广东惠州·一模）《辽史》记载：“（辽圣宗）以重九登高于高水南阜，祭天。赐从臣命妇菊花酒。”根据材料中的现象可知（      ）
+
+    A．北方民族交融趋势加强	B．黄河流域被契丹人占领
+
+    C．辽朝诗词歌赋十分兴盛	D．南宋朝廷偏安江南一隅
+
+    23．（2024·广东佛山·一模）下表所示为宋元时期契丹族使用的鸡冠壶，其形制的变化反映了（    ）
+
+    |||
+    | :-: | :-: |
+    |<p>早期的鸡冠壶。壶体扁圆，壶上的孔可交叉</p><p>捆扎将壶体牢牢地固定在马身后侧。</p>|<p>后期的鸡冠壶。壶体为圆体，穿孔式逐渐</p><p>转变为提梁式，方便农耕时使用。</p>|
+
+    A．民族交融进一步发展	B．生活方式根本变化
+
+    C．经济重心已完成南移	D．制瓷工艺高度发达
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    （1）持续沟通推进5G升级改造高铁红线内隧道、车站协调进场
+    （2）启动合新高铁立项工作；加快2个自建车站后续的物料、施工组织采购等准备
+    （3）根据第一批建设任务组织地市尽快与移动进行需求统筹沟通，确认室分共享建设分工
+    （4）加快推进基站极简改造储能柜、一体化机柜、移动共享室分器件、环境监测等招标准备工作
+    	
+    会议纪要（领导布置）		
+    无线年度工作会：本周开掉
+    建设：加快任务下发，和已下发任务开通，高铁隧道，按既定策略推进，抓紧时间，今年的建设相关配套的招标，尽快梳理，前期准备事情要抓紧时间
+    华为工程优化：地市充分用好督导和工程优化的服务，工程优化这周开始启动
+    用好通报：网优中心要学会利用好通报，抓两头带中间，月度通报抄送省公司相关部门和领导，省公司做通报管理，省网优干一身劲没法把工作抓好，必须调动地市积极性
+    和铁塔：正常工作的开展推荐，按既定目标，多做少说，主责在地市
+    三方协调：对地市做一些调度
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    [](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAbCAYAAAAQ2f3dAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEmSURBVFhH7ZJRjoMwEEN7lB6lR9uTt12nODLGE5I/PniSlRmPgVHE49N4/46G1uBsdualzCmvbbFZqo+6HPW8jv3qYgpfkuQkD1T5thiHGqp6ovMkkjylnPmN6Yv0oeRXUtxLPc/dLN0YhyOf56iuPKB9UrlYJUU9zbiA1kQzqsbqYhBIfiXA0/Fsz/k/BlJYBZIH3KcU9zTXZ7wx5RDaziSQ/CSiNTlkZxcDs75LmfZnFtN58vVUH2gNNEMB7w+L7Yb/sK+8kSp85s+1ORdrjaChM4HKB1qDUa57WAxogGhQBUa9+hUps3t2tBjQMAWSrwJVDdJM1RcjfbBR9SOB5FMg+ardP+YiWgPPuUDyk0r8xi7Dvdgq92Kr3Iutcu3F/q6nz/MLEdLQoI9gclYAAAAASUVORK5CYII=)**题02  中国古代史（七年级下册）**
+
+    **中考一模真题汇编（广东专用）**
+
+    **精选高频考题65题·选择题**
+
+    ![ref1]
+
+    **涉及考点**
+
+    **考点1 隋唐时期：繁荣与开放**
+
+    **考点2 辽宋夏金元时期：民族关系发展与社会变化**
+
+    **考点3 明清时期：统一多民族国家的巩固与社会危机![ref2]** 
+
+    ![ref1]
+
+    **考点1   隋唐时期：繁荣与开放**
+
+    1．（2024·广东惠州·一模）图为1953年陕西咸阳底张湾隋墓出土东罗马查士丁尼二世金币。这些金币可以用来研究隋朝时期（    ）
+
+    A．金属制造业	B．丝绸之路	C．边疆管理	D．民族交融
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    C．对外交往频繁	D．社会生活变迁
+
+    38．（2024·广东深圳·一模）王安石变法以“理财”“整军”为中心，涉及政治、经济、军事、社会、文化各方面。变法遵循的基本原则是（    ）
+
+    A．奠定藩镇割据的基础，以巩固统一	B．整顿政府官僚机构，提高行政效率
+
+    C．消除国家边防压力，解决财政危机	D．加强国家管理和控制，富国强兵
+
+    39．（2024·广东湛江·一模）下面图示中①和②处填写内容最为恰当的是（    ）
+
+    |` `① 时期|||
+    | :-: | :- | :- |
+    |政权并立到重建大一统国家|城市和国内外贸易空前繁荣： ② |四大发明技术的成熟|
+
+    A．三国两晋南北朝；实行休养生息政策	B．隋唐；郑和下西洋
+
+    C．辽宋夏金元；经济重心南移完成	D．明清；文学艺术硕果累累
+
+    40．（2024·广东湛江·一模）宋代时，中国人物画不再是以帝王将相、神鬼佛道、圣贤美姬为主角，而是开始有了普通老百姓的日常生活场景，从而使风俗画发展到一个鼎盛时期。这一现象出现的原因是（    ）
+
+    A．新型市民阶层的审美需求	B．绘画技巧的日益成熟
+
+    C．外来宗教艺术的传播影响	D．重文轻武的教化引导
+
+    41．（2024·广东湛江·一模）宋代出现了“歌吹酒家市，帆樯贾客津”“近坊灯火如昼明，十里东风吹市声”的景象，就是城郊也有“东门菜，西门水，南门柴，北门米”。这反映了（    ）
+
+    A．农业技术的进步	B．市坊界限被打破
+
+    C．海外贸易的兴盛	D．商品经济的繁荣
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    6．（2024·广东潮州·一模）唐朝初年，朝廷奖励军功，一些功臣武将进入决策阶层，充任宰相，如李靖、李勤、侯君集等，形成“出将入相”的现象。同时，一些高阶文官往往被任命为行军总管，指挥大军出征，形成“卿相统兵”的现象。这（    ）
+
+    A．提高了军事指挥效率	B．促进了国家统一局面出现
+
+    C．维系了朝廷统兵之权	D．影响了科举制的正常运行
+
+    7．（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）
+
+    A．战略位置很重要	B．商业贸易发达	C．是北方经济中心	D．文化繁荣兴盛
+
+    8．（2024·广东湛江·一模）“画圣”吴道子的《送子天王图》吸收了西域的画法，用炽热流动的线型来塑造人物与表达情趣。在色彩上，也吸收了印度佛教艺术的“着重色”。这体现了唐朝（    ）
+
+    A．中外交流的频繁	B．社会的繁荣开放
+
+    C．文化的兼容并包	D．民族关系的和睦
+
+    9．（2024·广东珠海·一模）唐朝孟郊有名句：“春风得意马蹄疾，一日看尽长安花。”描述了他登科后骑着马在京城游街时志得意满的情景。与此相关的制度是（    ）
+
+    A．世袭制	B．分封制	C．推恩令	D．科举制
+
+    10．（2024·广东·一模）题7图是三彩男装女立俑，女着男装是唐代女子服饰的一大特点。这印证了唐朝（    ）
+
+    A．社会风气开放	B．绘画名家辈出
+
+    C．都市商业繁荣	D．对外贸易发达
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    C．汲取了中华文明的精华	D．在世界范围广泛传播
+
+    49．（2024·广东惠州·一模）军机处设立之后，每日折奏多者至五六十件，年终十二月二十日为最末之一日，折奏为多至百余件，或明发上谕，或廷寄，皆于当天办完，未有压搁至一日者。这表明军机处（    ）
+
+    A．成为中央决策机构	B．行政办事效率较高
+
+    C．行政程序非常繁琐	D．保密意识极具强烈
+
+    50．（2024·广东惠州·一模）根据以下的两则不同类型的材料，可推知（      ）
+
+    |文字材料|清军平定大、小和卓叛乱图|
+    | :-: | :-: |
+    |<p>回部上层贵族大、小和卓发动叛乱。隆皇帝下令调兵讨伐，并宣布只擒拿大、小和卓，各族人民皆为无罪之人，不会株连。在维吾尔等族人民的支持下，清军经过两年战斗，平定了这场分裂祖国的叛乱。</p><p>——摘自部编版七年级历史（下册）</p>||
+    A．乾隆率军平定了大小和兄弟叛乱	B．清朝军队阵容齐整纪律严明
+
+    C．清军讨伐叛乱时获得了全国支持	D．清军平定了西北地区的叛乱
+
+    51．（2024·广东惠州·一模）东南亚一带明朝政治威望极高。1405年明成祖封满刺加（今马来西亚）酋长为国王，暹罗（今泰国）发兵夺其印。1407年郑和到满剌加举行封王仪式，“是后暹罗莫政侵扰”。这表明（      ）
+
+    A．郑和下西洋主要为了宣扬明朝的国威	B．明朝是维护亚洲和平稳定的重要力量
+
+    C．郑和下西洋是人类航海史上伟大壮举	D．明朝的航海事业因为消耗过大而终止
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    52．（2024·广东湛江·一模）有学者认为：“明政府并不关心中外贸易发展状况，如何‘怀柔远人’，使‘四夷宾服，万国来朝’才是其最为重要的目标。”以下符合该学者观点的史实是（    ）
+
+    A．戚继光抗倭	B．郑成功收复台湾	C．郑和下西洋	D．平定准噶尔叛乱
+
+    53．（2024·广东湛江·一模）宋元时期，虽然有零星自画像传世，但多将人物融入山水背景或群像之中。明清时期，自画像中的人物大多从背景中独立出来，突出展现了眼睛、额头、皱纹和老年斑等面部特征。自画像风格的变化，折射出明清时期（    ）
+
+    A．个性发展的价值追求	B．阶级矛盾不断加剧
+
+    C．趋于成熟的绘画艺术	D．社会氛围日趋保守
+
+    54．（2024·广东湛江·一模）1754年，在改建承德避暑山庄的丽正门时，乾隆皇帝命人用满、蒙、汉、维、藏五种文字题写匾额，以体现自己所主张的“以昭国家一统同文之盛”的文化政策。这表明，乾隆皇帝（    ）
+
+    A．精通多种民族语言	B．具有社会危机意识
+
+    C．推行文化专制政策	D．注重维护国家统一
+
+    55．（2024·广东潮州·一模）下图为第一历史档案馆保存的康熙皇帝演算数学的草稿纸。据此可知，当时（    ）
+
+    《圣祖算草》影印图
+
+    A．西方科学传入中国	B．传统科技遭遇困境
+
+    C．闭关锁国政策松动	D．统治危机初步显现
+
+    56．（2024·广东潮州·一模）明朝在笞、杖、徒、流、死传统五刑外，增加了充军、枭令、夷族、刺字、凌迟等刑，不仅使传统的肉刑复活，而且将五代以来最残酷的凌迟入律。明朝刑罚种类的增加反映了（    ）
+
+    A．社会生活失去了活力	B．传统礼教作用削弱
+', properties={}, messageType=SYSTEM}]
+25-12-26.10:38:44.487 [http-nio-8090-exec-10] INFO  OllamaAiServiceImpl    - RAG 生成开始, message: 第七题的答案是啥
+25-12-26.10:38:44.890 [http-nio-8090-exec-10] INFO  OllamaAiServiceImpl    - messages: [UserMessage{content='第七题的答案是啥', properties={}, messageType=USER}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    29．（2024·广东湛江·一模）宋仁宗在庆历三年（1043年）的诏令中指出，圩田“能御水旱”。范仲淹也认为，“（圩田）旱则开闸引江水之利，潦则闭闸拒江水之害。旱涝不及，为农美利”。据此可知，江南地区圩田的发展（    ）
+
+    A．破坏了生态平衡	B．导致了税收锐减
+
+    C．带来了交通便利	D．促进了农业发展
+
+    30．（2024·广东江门·一模）北宋167年间科举所取文士合计60035名，平均每年360人。这一数值约为唐代的5倍，元代的30倍，明代4倍，清代的3．4倍。而武举共取士868名，年均5人。造就宋代该现象出现的原因是（      ）
+
+    A．分裂割据局面得以结束	B．实行重文轻武治国政策
+
+    C．科举考试制度十分完善	D．政府重视行政效率提升
+
+    31．（2024·广东珠海·一模）澶渊之盟后，宋、辽分别在沿边地区陆续开放多处榷场（由官府主导控制的对外贸易市场）互市贸易，此后双方百年间不再有大规模战争。这说明榷场的设立（    ）
+
+    A．扩大了宋朝统治区域	B．推动了朝贡贸易发展
+
+    C．改变了政权并立局面	D．加强了宋辽经济联系
+
+    32．（2024·广东深圳·一模）中国古代中原王朝是立足于东亚的农业大国，汉唐农业帝国的立国态势是“头枕三河、面向西北（草原）”，但是到了宋代、特别是南宋，其立国态势一变而为“头枕东南，面向海洋”。宋代的这一变化是基于 （    ）
+
+    A．丝绸之路的兴起	B．农耕经济的势微
+
+    C．中央集权的发展	D．民族政权的对峙
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    20．（2024·广东惠州·一模）忽必烈即位初期，委派重臣以中书省官“行某处省事”名义，到地方行使中书省职权，后来行省逐渐由临时性的中央派出机构定型为常设的地方一级行政机构。但仍长期保留着派出机构的性质。据此可知（    ）
+
+    A．行省不是法定的地方行政机构	B．行省权力具有大而不专特点
+
+    C．行省制度适应了国家治理需要	D．元朝边疆治理与内地一体化
+
+    21．（2024·广东肇庆·一模）元朝规定：各行省的重大民政事务必须呈报中书省，军政要务则需呈报枢密院。没有来自中央的诏旨，行省官员不能更改赋税征收制度，不得调动军队。这体现行省制度（    ）
+
+    A．加强了中央集权	B．削弱了丞相权力
+
+    C．监察了地方官吏	D．助长了地方割地
+
+    22．（2024·广东惠州·一模）《辽史》记载：“（辽圣宗）以重九登高于高水南阜，祭天。赐从臣命妇菊花酒。”根据材料中的现象可知（      ）
+
+    A．北方民族交融趋势加强	B．黄河流域被契丹人占领
+
+    C．辽朝诗词歌赋十分兴盛	D．南宋朝廷偏安江南一隅
+
+    23．（2024·广东佛山·一模）下表所示为宋元时期契丹族使用的鸡冠壶，其形制的变化反映了（    ）
+
+    |||
+    | :-: | :-: |
+    |<p>早期的鸡冠壶。壶体扁圆，壶上的孔可交叉</p><p>捆扎将壶体牢牢地固定在马身后侧。</p>|<p>后期的鸡冠壶。壶体为圆体，穿孔式逐渐</p><p>转变为提梁式，方便农耕时使用。</p>|
+
+    A．民族交融进一步发展	B．生活方式根本变化
+
+    C．经济重心已完成南移	D．制瓷工艺高度发达
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    C．对外交往频繁	D．社会生活变迁
+
+    38．（2024·广东深圳·一模）王安石变法以“理财”“整军”为中心，涉及政治、经济、军事、社会、文化各方面。变法遵循的基本原则是（    ）
+
+    A．奠定藩镇割据的基础，以巩固统一	B．整顿政府官僚机构，提高行政效率
+
+    C．消除国家边防压力，解决财政危机	D．加强国家管理和控制，富国强兵
+
+    39．（2024·广东湛江·一模）下面图示中①和②处填写内容最为恰当的是（    ）
+
+    |` `① 时期|||
+    | :-: | :- | :- |
+    |政权并立到重建大一统国家|城市和国内外贸易空前繁荣： ② |四大发明技术的成熟|
+
+    A．三国两晋南北朝；实行休养生息政策	B．隋唐；郑和下西洋
+
+    C．辽宋夏金元；经济重心南移完成	D．明清；文学艺术硕果累累
+
+    40．（2024·广东湛江·一模）宋代时，中国人物画不再是以帝王将相、神鬼佛道、圣贤美姬为主角，而是开始有了普通老百姓的日常生活场景，从而使风俗画发展到一个鼎盛时期。这一现象出现的原因是（    ）
+
+    A．新型市民阶层的审美需求	B．绘画技巧的日益成熟
+
+    C．外来宗教艺术的传播影响	D．重文轻武的教化引导
+
+    41．（2024·广东湛江·一模）宋代出现了“歌吹酒家市，帆樯贾客津”“近坊灯火如昼明，十里东风吹市声”的景象，就是城郊也有“东门菜，西门水，南门柴，北门米”。这反映了（    ）
+
+    A．农业技术的进步	B．市坊界限被打破
+
+    C．海外贸易的兴盛	D．商品经济的繁荣
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    62．（2024·广东阳江·一模）清朝前期，“广州十三行”从欧洲进口画纸，雇佣中国画师，绘制了大批具有西方写实风格的动植物画，出口到欧洲各国并得到高度认可。这说明当时（    ）
+
+    A．清朝实行文化专制	B．中国科技领先世界
+
+    C．出现崇洋逐新趋向	D．中外经济保持联系
+
+    63．（2024·广东佛山·一模）今四川康定，三国蜀汉称“打箭炉”，唐宋属吐蕃；元置宜抚司；明置宣慰司；清光绪三十四年改设康定府。这一趋势反映了（    ）
+
+    A．地方管理因地制宜	B．西域地区得到有效治理
+
+    C．君主专制不断强化	D．统一多民族国家的巩固
+
+    64．（2024·广东湛江·一模）清代学者谢济世注《大学》，从《礼记》本，不从朱熹《四书章句集注》本，被认为犯禁。雍正帝认为他借注经发泄对皇帝的怨恨，犯的是悖逆大罪。据此可知，雍正帝的这一看法源于（    ）
+
+    A．解决民族矛盾的需要	B．国家反腐倡廉的需要
+
+    C．推行教育文化的需要	D．加强思想控制的需要
+
+    65．（2024·广东湛江·一模）下图中的数据反映了清朝中期（    ）
+
+    A．中国经济总量居世界首位	B．人口增长使人地矛盾突出
+
+    C．农业生产推动手工业发展	D．农村地区出现工商业市镇  
+    ![C:\Users\DELL\AppData\Local\Temp\ksohtml18200\wps1.
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    |<p>宫词   其二十一</p><p>[唐]花蕊夫人徐氏</p><p>殿前宫女总纤腰，初学乘骑怯又娇。</p><p>上得马来才欲走，几回抛鞚抱鞍桥。</p>|<p>宫词一百首（节选）</p><p>[唐]王建</p><p>殿前铺设两边楼，寒食宫人步打球。</p><p>一半走来争跪拜，上棚先谢得头筹。</p>|
+    | :-: | :-: |
+
+    A．进入鼎盛时期	B．尚武风气盛行	C．民族关系和睦	D．社会风气开放
+
+    17．（2024·广东湛江·一模）《和贾舍人早朝大明宫之作》中的“九天阊阖开宫殿，万国衣冠（众多国家使臣）拜冕旒（唐朝天子）”，形象地描绘了唐代（    ）
+
+    A．战争纷扰频仍	B．民族关系融洽
+
+    C．对外交流频繁	D．经济繁荣发展
+
+    18．（2023·广东佛山·一模）下图为唐高宗章怀太子墓的壁画《马球图》，描绘了唐代宫廷中开展马球运动的场景。作为史料，该图可用于说明唐代（      ）
+
+    A．对外交往成效显著	B．宫廷生活奢靡无度
+
+    C．市民生活丰富多彩	D．社会风气刚劲豪迈
+
+    **考点2  辽宋夏金元时期：民族关系发展与社会变化**
+
+    19．（2024·广东惠州·一模）如下表，这说明（      ）
+
+    |内容|文献出处|作者|
+    | :- | :- | :- |
+    |楚越之地，地广人希（稀），饭稻羹鱼。成火耕而水耨……无积聚而多贫|《史记·货殖列传》|（西汉）司马迁|
+    |江南之为国盛矣……鱼盐杞梓之利，充仞八方：丝绵布帛之饶，覆衣天下|《宋书》|（南朝）沈约|
+
+    A．江南地区经济发展	B．北方地区战乱频繁
+
+    C．北方人口往南迁移	D．全国经济重心南移
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    （1）持续沟通推进5G升级改造高铁红线内隧道、车站协调进场
+    （2）启动合新高铁立项工作；加快2个自建车站后续的物料、施工组织采购等准备
+    （3）根据第一批建设任务组织地市尽快与移动进行需求统筹沟通，确认室分共享建设分工
+    （4）加快推进基站极简改造储能柜、一体化机柜、移动共享室分器件、环境监测等招标准备工作
+    	
+    会议纪要（领导布置）		
+    无线年度工作会：本周开掉
+    建设：加快任务下发，和已下发任务开通，高铁隧道，按既定策略推进，抓紧时间，今年的建设相关配套的招标，尽快梳理，前期准备事情要抓紧时间
+    华为工程优化：地市充分用好督导和工程优化的服务，工程优化这周开始启动
+    用好通报：网优中心要学会利用好通报，抓两头带中间，月度通报抄送省公司相关部门和领导，省公司做通报管理，省网优干一身劲没法把工作抓好，必须调动地市积极性
+    和铁塔：正常工作的开展推荐，按既定目标，多做少说，主责在地市
+    三方协调：对地市做一些调度
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    6．（2024·广东潮州·一模）唐朝初年，朝廷奖励军功，一些功臣武将进入决策阶层，充任宰相，如李靖、李勤、侯君集等，形成“出将入相”的现象。同时，一些高阶文官往往被任命为行军总管，指挥大军出征，形成“卿相统兵”的现象。这（    ）
+
+    A．提高了军事指挥效率	B．促进了国家统一局面出现
+
+    C．维系了朝廷统兵之权	D．影响了科举制的正常运行
+
+    7．（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）
+
+    A．战略位置很重要	B．商业贸易发达	C．是北方经济中心	D．文化繁荣兴盛
+
+    8．（2024·广东湛江·一模）“画圣”吴道子的《送子天王图》吸收了西域的画法，用炽热流动的线型来塑造人物与表达情趣。在色彩上，也吸收了印度佛教艺术的“着重色”。这体现了唐朝（    ）
+
+    A．中外交流的频繁	B．社会的繁荣开放
+
+    C．文化的兼容并包	D．民族关系的和睦
+
+    9．（2024·广东珠海·一模）唐朝孟郊有名句：“春风得意马蹄疾，一日看尽长安花。”描述了他登科后骑着马在京城游街时志得意满的情景。与此相关的制度是（    ）
+
+    A．世袭制	B．分封制	C．推恩令	D．科举制
+
+    10．（2024·广东·一模）题7图是三彩男装女立俑，女着男装是唐代女子服饰的一大特点。这印证了唐朝（    ）
+
+    A．社会风气开放	B．绘画名家辈出
+
+    C．都市商业繁荣	D．对外贸易发达
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    52．（2024·广东湛江·一模）有学者认为：“明政府并不关心中外贸易发展状况，如何‘怀柔远人’，使‘四夷宾服，万国来朝’才是其最为重要的目标。”以下符合该学者观点的史实是（    ）
+
+    A．戚继光抗倭	B．郑成功收复台湾	C．郑和下西洋	D．平定准噶尔叛乱
+
+    53．（2024·广东湛江·一模）宋元时期，虽然有零星自画像传世，但多将人物融入山水背景或群像之中。明清时期，自画像中的人物大多从背景中独立出来，突出展现了眼睛、额头、皱纹和老年斑等面部特征。自画像风格的变化，折射出明清时期（    ）
+
+    A．个性发展的价值追求	B．阶级矛盾不断加剧
+
+    C．趋于成熟的绘画艺术	D．社会氛围日趋保守
+
+    54．（2024·广东湛江·一模）1754年，在改建承德避暑山庄的丽正门时，乾隆皇帝命人用满、蒙、汉、维、藏五种文字题写匾额，以体现自己所主张的“以昭国家一统同文之盛”的文化政策。这表明，乾隆皇帝（    ）
+
+    A．精通多种民族语言	B．具有社会危机意识
+
+    C．推行文化专制政策	D．注重维护国家统一
+
+    55．（2024·广东潮州·一模）下图为第一历史档案馆保存的康熙皇帝演算数学的草稿纸。据此可知，当时（    ）
+
+    《圣祖算草》影印图
+
+    A．西方科学传入中国	B．传统科技遭遇困境
+
+    C．闭关锁国政策松动	D．统治危机初步显现
+
+    56．（2024·广东潮州·一模）明朝在笞、杖、徒、流、死传统五刑外，增加了充军、枭令、夷族、刺字、凌迟等刑，不仅使传统的肉刑复活，而且将五代以来最残酷的凌迟入律。明朝刑罚种类的增加反映了（    ）
+
+    A．社会生活失去了活力	B．传统礼教作用削弱
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    24．（2024·广东湛江·一模）1260年，元朝首先开辟了自燕京（今北京市）至开平府（今内蒙古正蓝旗东）和开平府至京兆（今陕西西安）两条路线，“每十里或十五里、二十五里，则设一（急递）铺”，这（    ）
+
+    A．有利于政令通行	B．便利了粮食运输
+
+    C．有利于地方分权	D．便利了海外贸易
+
+    25．（2024·广东潮州·一模）元世祖时，朝廷每年征收1211万余石税粮，其中449万石来自江浙行省，115万石来自江西行省，84万石来自湖广行省。元世祖还令人疏通、开凿运河，把江南的杭州与北方的大都用南北大运河连通。这表明（    ）
+
+    A．行省制度日益完善	B．赋税制度比较混乱
+
+    C．南方成为经济重心	D．朝廷赋税不断加重
+
+    26．（2024·广东潮州·一模）宋初规定，府州的公文要在辖境内颁行，必须由长官与通判共同签押。例如，知府或知州“无得擅断，徒、杖刑以下，听与通判官等，量罪区分”。这种做法旨在（    ）
+
+    A．加强对地方的控制	B．防止武将专权
+
+    C．减轻政府财政负担	D．强化司法监管
+
+    27．（2024·广东广州·一模）如表为北宋熙宁九年（1076年）赋粮南方及北方所占比例，表格信息说明（    ）
+
+    |单位|总计|北方|南方|南方所占比例|
+    | :- | :- | :- | :- | :- |
+    |贯、石、匹、两|10018153|4414841|5603312|55．96%|
+
+    A．黄河流域战乱频繁	B．文化重心开始南移
+
+    C．南方地区地位重要	D．北民南迁速度加快
+
+    28．（2024·广东佛山·一模）北宋的皇家林苑，每年三月一日至四月八日，都会对外开放，“许士庶游行”，“其在京官司（即政府部门），不妨公事，任便宴游”。这表明，北宋（      ）
+
+    A．都市人口众多	B．官民自由平等	C．中央集权加强	D．社会氛围宽松
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    [](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAbCAYAAAAQ2f3dAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEmSURBVFhH7ZJRjoMwEEN7lB6lR9uTt12nODLGE5I/PniSlRmPgVHE49N4/46G1uBsdualzCmvbbFZqo+6HPW8jv3qYgpfkuQkD1T5thiHGqp6ovMkkjylnPmN6Yv0oeRXUtxLPc/dLN0YhyOf56iuPKB9UrlYJUU9zbiA1kQzqsbqYhBIfiXA0/Fsz/k/BlJYBZIH3KcU9zTXZ7wx5RDaziSQ/CSiNTlkZxcDs75LmfZnFtN58vVUH2gNNEMB7w+L7Yb/sK+8kSp85s+1ORdrjaChM4HKB1qDUa57WAxogGhQBUa9+hUps3t2tBjQMAWSrwJVDdJM1RcjfbBR9SOB5FMg+ardP+YiWgPPuUDyk0r8xi7Dvdgq92Kr3Iutcu3F/q6nz/MLEdLQoI9gclYAAAAASUVORK5CYII=)**题02  中国古代史（七年级下册）**
+
+    **中考一模真题汇编（广东专用）**
+
+    **精选高频考题65题·选择题**
+
+    ![ref1]
+
+    **涉及考点**
+
+    **考点1 隋唐时期：繁荣与开放**
+
+    **考点2 辽宋夏金元时期：民族关系发展与社会变化**
+
+    **考点3 明清时期：统一多民族国家的巩固与社会危机![ref2]** 
+
+    ![ref1]
+
+    **考点1   隋唐时期：繁荣与开放**
+
+    1．（2024·广东惠州·一模）图为1953年陕西咸阳底张湾隋墓出土东罗马查士丁尼二世金币。这些金币可以用来研究隋朝时期（    ）
+
+    A．金属制造业	B．丝绸之路	C．边疆管理	D．民族交融
+', properties={}, messageType=SYSTEM}]
+25-12-26.10:42:28.479 [http-nio-8090-exec-9] INFO  OllamaAiServiceImpl    - RAG 生成开始, message: 但我问你的是第七题，7．（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）
+25-12-26.10:42:28.810 [http-nio-8090-exec-9] INFO  OllamaAiServiceImpl    - messages: [UserMessage{content='但我问你的是第七题，7．（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）', properties={}, messageType=USER}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    62．（2024·广东阳江·一模）清朝前期，“广州十三行”从欧洲进口画纸，雇佣中国画师，绘制了大批具有西方写实风格的动植物画，出口到欧洲各国并得到高度认可。这说明当时（    ）
+
+    A．清朝实行文化专制	B．中国科技领先世界
+
+    C．出现崇洋逐新趋向	D．中外经济保持联系
+
+    63．（2024·广东佛山·一模）今四川康定，三国蜀汉称“打箭炉”，唐宋属吐蕃；元置宜抚司；明置宣慰司；清光绪三十四年改设康定府。这一趋势反映了（    ）
+
+    A．地方管理因地制宜	B．西域地区得到有效治理
+
+    C．君主专制不断强化	D．统一多民族国家的巩固
+
+    64．（2024·广东湛江·一模）清代学者谢济世注《大学》，从《礼记》本，不从朱熹《四书章句集注》本，被认为犯禁。雍正帝认为他借注经发泄对皇帝的怨恨，犯的是悖逆大罪。据此可知，雍正帝的这一看法源于（    ）
+
+    A．解决民族矛盾的需要	B．国家反腐倡廉的需要
+
+    C．推行教育文化的需要	D．加强思想控制的需要
+
+    65．（2024·广东湛江·一模）下图中的数据反映了清朝中期（    ）
+
+    A．中国经济总量居世界首位	B．人口增长使人地矛盾突出
+
+    C．农业生产推动手工业发展	D．农村地区出现工商业市镇  
+    ![C:\Users\DELL\AppData\Local\Temp\ksohtml18200\wps1.
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    42．（2024·广东湛江·一模）元朝在全国共设有驿站约1500处，分为陆站、水站两大类。陆站以马站为主，又设有牛站、车站、轿站、步站等种类，在黑龙江下游还有狗站，以狗拉雪橇作为交通工具。水站则用船。这反映出，元朝的驿站设置（    ）
+
+    A．注重因地制宜	B．沿袭前朝旧制	C．保障政令传达	D．促进民族交融
+
+    43．（2024·广东佛山·一模）元朝统一全国后，南方的书籍成船成车地运到北方。北方士人到南方访友问学，南方士人则终于有机会游历中原诸多的名山大川或孔孟故里等人文胜地。这（      ）
+
+    A．推动了文化交流	B．扩大了元朝疆域	C．消除了民族隔阂	D．加强了边疆管辖
+
+    44．（2024·广东茂名·一模）忽必烈统治时期，虽然依照中原王朝的统治方法，设立各种机构，推行汉法，但大量阻碍社会进步的蒙古旧制仍得以保留，并且统治集团内大多数人始终对汉族地区的典章制度、思想文化有比较深的隔膜。这一现象反映出，忽必烈统治时期（    ）
+
+    A．政治体制学习中原王朝	B．贵族集团的包容性强
+
+    C．蒙古部落文明具有优势	D．政权封建化困难重重
+
+    45．（2024·广东茂名·一模）围棋是发源于中原的一种益智游戏。考古学家在辽墓中发现了辽代玛瑙双陆棋。南宋叶隆礼《契丹国志》记载：“辽人……夏月以布易毡帐，藉草围棋……”据此可知（    ）
+
+    A．辽宋间商品交换频繁	B．契丹族受汉文化影响
+
+    C．契丹习俗受汉人喜爱	D．女真族学习中原文化
+
+    46．（2024·广东揭阳·一模）两宋期间，在宋朝的影响下，辽、金、西夏皆有向周边政权馈赠统治者遗留物的行为。据材料可知（    ）
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    （1）持续沟通推进5G升级改造高铁红线内隧道、车站协调进场
+    （2）启动合新高铁立项工作；加快2个自建车站后续的物料、施工组织采购等准备
+    （3）根据第一批建设任务组织地市尽快与移动进行需求统筹沟通，确认室分共享建设分工
+    （4）加快推进基站极简改造储能柜、一体化机柜、移动共享室分器件、环境监测等招标准备工作
+    	
+    会议纪要（领导布置）		
+    无线年度工作会：本周开掉
+    建设：加快任务下发，和已下发任务开通，高铁隧道，按既定策略推进，抓紧时间，今年的建设相关配套的招标，尽快梳理，前期准备事情要抓紧时间
+    华为工程优化：地市充分用好督导和工程优化的服务，工程优化这周开始启动
+    用好通报：网优中心要学会利用好通报，抓两头带中间，月度通报抄送省公司相关部门和领导，省公司做通报管理，省网优干一身劲没法把工作抓好，必须调动地市积极性
+    和铁塔：正常工作的开展推荐，按既定目标，多做少说，主责在地市
+    三方协调：对地市做一些调度
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    24．（2024·广东湛江·一模）1260年，元朝首先开辟了自燕京（今北京市）至开平府（今内蒙古正蓝旗东）和开平府至京兆（今陕西西安）两条路线，“每十里或十五里、二十五里，则设一（急递）铺”，这（    ）
+
+    A．有利于政令通行	B．便利了粮食运输
+
+    C．有利于地方分权	D．便利了海外贸易
+
+    25．（2024·广东潮州·一模）元世祖时，朝廷每年征收1211万余石税粮，其中449万石来自江浙行省，115万石来自江西行省，84万石来自湖广行省。元世祖还令人疏通、开凿运河，把江南的杭州与北方的大都用南北大运河连通。这表明（    ）
+
+    A．行省制度日益完善	B．赋税制度比较混乱
+
+    C．南方成为经济重心	D．朝廷赋税不断加重
+
+    26．（2024·广东潮州·一模）宋初规定，府州的公文要在辖境内颁行，必须由长官与通判共同签押。例如，知府或知州“无得擅断，徒、杖刑以下，听与通判官等，量罪区分”。这种做法旨在（    ）
+
+    A．加强对地方的控制	B．防止武将专权
+
+    C．减轻政府财政负担	D．强化司法监管
+
+    27．（2024·广东广州·一模）如表为北宋熙宁九年（1076年）赋粮南方及北方所占比例，表格信息说明（    ）
+
+    |单位|总计|北方|南方|南方所占比例|
+    | :- | :- | :- | :- | :- |
+    |贯、石、匹、两|10018153|4414841|5603312|55．96%|
+
+    A．黄河流域战乱频繁	B．文化重心开始南移
+
+    C．南方地区地位重要	D．北民南迁速度加快
+
+    28．（2024·广东佛山·一模）北宋的皇家林苑，每年三月一日至四月八日，都会对外开放，“许士庶游行”，“其在京官司（即政府部门），不妨公事，任便宴游”。这表明，北宋（      ）
+
+    A．都市人口众多	B．官民自由平等	C．中央集权加强	D．社会氛围宽松
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    |<p>宫词   其二十一</p><p>[唐]花蕊夫人徐氏</p><p>殿前宫女总纤腰，初学乘骑怯又娇。</p><p>上得马来才欲走，几回抛鞚抱鞍桥。</p>|<p>宫词一百首（节选）</p><p>[唐]王建</p><p>殿前铺设两边楼，寒食宫人步打球。</p><p>一半走来争跪拜，上棚先谢得头筹。</p>|
+    | :-: | :-: |
+
+    A．进入鼎盛时期	B．尚武风气盛行	C．民族关系和睦	D．社会风气开放
+
+    17．（2024·广东湛江·一模）《和贾舍人早朝大明宫之作》中的“九天阊阖开宫殿，万国衣冠（众多国家使臣）拜冕旒（唐朝天子）”，形象地描绘了唐代（    ）
+
+    A．战争纷扰频仍	B．民族关系融洽
+
+    C．对外交流频繁	D．经济繁荣发展
+
+    18．（2023·广东佛山·一模）下图为唐高宗章怀太子墓的壁画《马球图》，描绘了唐代宫廷中开展马球运动的场景。作为史料，该图可用于说明唐代（      ）
+
+    A．对外交往成效显著	B．宫廷生活奢靡无度
+
+    C．市民生活丰富多彩	D．社会风气刚劲豪迈
+
+    **考点2  辽宋夏金元时期：民族关系发展与社会变化**
+
+    19．（2024·广东惠州·一模）如下表，这说明（      ）
+
+    |内容|文献出处|作者|
+    | :- | :- | :- |
+    |楚越之地，地广人希（稀），饭稻羹鱼。成火耕而水耨……无积聚而多贫|《史记·货殖列传》|（西汉）司马迁|
+    |江南之为国盛矣……鱼盐杞梓之利，充仞八方：丝绵布帛之饶，覆衣天下|《宋书》|（南朝）沈约|
+
+    A．江南地区经济发展	B．北方地区战乱频繁
+
+    C．北方人口往南迁移	D．全国经济重心南移
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    2．（2024·广东肇庆·一模）据史料记载，唐太宗征讨辽东时，掳得少数民族百姓一万四千口，按例当分赏将士，“上愍（同‘悯’）其父子夫妇离散，命有司平其直（值），悉以钱布赎为民”。此外，众多少数民族将领也获得唐太宗重用，他们或成为驸马，或被赐予李姓。这主要反映了唐太宗（    ）
+
+    A．开放包容的民族意识	B．兼收并蓄的文化观念
+
+    C．灵活务实的对外政策	D．选贤任能的治国手段
+
+    3．（2024·广东湛江·一模）下面是后人对隋朝大运河的不同评述，据此关于大运河的开通理解最准确的是（    ）
+
+    |<p>皮日休：“北通涿郡之渔商，南运江都之转输，其为利也博哉！”</p><p>李敬方：“汴水通淮利最多，生人为害亦相和。东南四十三州地，取尽脂膏是此河。”</p>|
+    | :- |
+
+    A．加剧了人民的负担	B．促进了南北间交流
+
+    C．应一分为二来看待	D．应持完全肯定态度
+
+    4．（2024·广东惠州·一模）由下图可知，三省六部制（      ）
+
+    A．加强了中央对地方的控制	B．强化了皇帝对百官的控制
+
+    C．严格考察了各级官吏的政绩	D．明确了中央机构的决策程序
+
+    5．（2024·广东深圳·一模）江淮以及苏杭地区，战国、西汉曾为瘴气重病区，但至隋唐时，瘴气已经完全销声匿迹。秦汉时，人们认为“南方恶地，疾病流行，环境卑湿”；但在唐人观念中，江南地区已变成为令人向往的地区，白居易曾说“江南好”“能不忆江南?”。导致这些变化的主要原因是（    ）
+
+    A．江南已成为经济重心	B．南方防疫经验丰富
+
+    C．南方农耕区的拓展	D．隋朝大运河沟通南北经济交流
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    [](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAbCAYAAAAQ2f3dAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEmSURBVFhH7ZJRjoMwEEN7lB6lR9uTt12nODLGE5I/PniSlRmPgVHE49N4/46G1uBsdualzCmvbbFZqo+6HPW8jv3qYgpfkuQkD1T5thiHGqp6ovMkkjylnPmN6Yv0oeRXUtxLPc/dLN0YhyOf56iuPKB9UrlYJUU9zbiA1kQzqsbqYhBIfiXA0/Fsz/k/BlJYBZIH3KcU9zTXZ7wx5RDaziSQ/CSiNTlkZxcDs75LmfZnFtN58vVUH2gNNEMB7w+L7Yb/sK+8kSp85s+1ORdrjaChM4HKB1qDUa57WAxogGhQBUa9+hUps3t2tBjQMAWSrwJVDdJM1RcjfbBR9SOB5FMg+ardP+YiWgPPuUDyk0r8xi7Dvdgq92Kr3Iutcu3F/q6nz/MLEdLQoI9gclYAAAAASUVORK5CYII=)**题02  中国古代史（七年级下册）**
+
+    **中考一模真题汇编（广东专用）**
+
+    **精选高频考题65题·选择题**
+
+    ![ref1]
+
+    **涉及考点**
+
+    **考点1 隋唐时期：繁荣与开放**
+
+    **考点2 辽宋夏金元时期：民族关系发展与社会变化**
+
+    **考点3 明清时期：统一多民族国家的巩固与社会危机![ref2]** 
+
+    ![ref1]
+
+    **考点1   隋唐时期：繁荣与开放**
+
+    1．（2024·广东惠州·一模）图为1953年陕西咸阳底张湾隋墓出土东罗马查士丁尼二世金币。这些金币可以用来研究隋朝时期（    ）
+
+    A．金属制造业	B．丝绸之路	C．边疆管理	D．民族交融
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    33．（2024·广东阳江·一模）元代专门设置站户负责驿站事务，为过往的使臣提供马匹、食物等，中原汉地的驿站由 汉族充任站户，而草原地区的站户由牧民担任，东北森林、冰雪地带的驿站则用狗站。这反映了元朝驿站（    ）
+
+    A．与市场联系紧密		B．促进了民族交融
+
+    C．管理方式很灵活		D．带动了经济发展
+
+    34．（2024·广东阳江·一模）据史料记载，宋代帝王“日阅三卷”，以至乡童“朝诵暮弦”，时人甚至有“人生至乐无如读书”的说法。由此可见，宋代（    ）
+
+    A．形成了“重文”的社会风气	B．儒家思想开始受到推崇
+
+    C．地方治理重点在文化教育	D．国家教育体制十分完备
+
+    35．（2024·广东佛山·一模）元朝时，船工和水手将海洋气象、潮汐规律编成口诀进行预报，对海域水文地理进行勘察记录，确立导航制。这表明当时（    ）
+
+    A．能准确预报天气变化	B．元朝疆域得到了扩展
+
+    C．注重航海经验的总结	D．指南针已经广泛应用
+
+    36．（2024·广东肇庆·一模）《史记·货殖列传》中记载：“关中之地，于天下三分之一，而人众不过什三。然量其富，什居其六。”自唐朝以后，出现了“今赋出天下，江南居十九”的现象。材料反映了（    ）
+
+    A．关中之地商品经济繁荣	B．江南自然条件的优越
+
+    C．南北双方经济类型不同	D．古代经济重心的南移
+
+    37．（2024·广东广州·一模）下图为小史同学为自己的历史课堂笔记本编制的目录（部分），该目录反映的时代特征是（    ）
+
+    |<p>辽、西夏与北宋的并立</p><p>金与南宋的对峙</p><p>蒙古族的兴起与元朝的建立</p><p>元朝的统治</p>|
+    | :- |
+
+    A．文化繁荣昌盛	B．民族关系发展
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    C．汲取了中华文明的精华	D．在世界范围广泛传播
+
+    49．（2024·广东惠州·一模）军机处设立之后，每日折奏多者至五六十件，年终十二月二十日为最末之一日，折奏为多至百余件，或明发上谕，或廷寄，皆于当天办完，未有压搁至一日者。这表明军机处（    ）
+
+    A．成为中央决策机构	B．行政办事效率较高
+
+    C．行政程序非常繁琐	D．保密意识极具强烈
+
+    50．（2024·广东惠州·一模）根据以下的两则不同类型的材料，可推知（      ）
+
+    |文字材料|清军平定大、小和卓叛乱图|
+    | :-: | :-: |
+    |<p>回部上层贵族大、小和卓发动叛乱。隆皇帝下令调兵讨伐，并宣布只擒拿大、小和卓，各族人民皆为无罪之人，不会株连。在维吾尔等族人民的支持下，清军经过两年战斗，平定了这场分裂祖国的叛乱。</p><p>——摘自部编版七年级历史（下册）</p>||
+    A．乾隆率军平定了大小和兄弟叛乱	B．清朝军队阵容齐整纪律严明
+
+    C．清军讨伐叛乱时获得了全国支持	D．清军平定了西北地区的叛乱
+
+    51．（2024·广东惠州·一模）东南亚一带明朝政治威望极高。1405年明成祖封满刺加（今马来西亚）酋长为国王，暹罗（今泰国）发兵夺其印。1407年郑和到满剌加举行封王仪式，“是后暹罗莫政侵扰”。这表明（      ）
+
+    A．郑和下西洋主要为了宣扬明朝的国威	B．明朝是维护亚洲和平稳定的重要力量
+
+    C．郑和下西洋是人类航海史上伟大壮举	D．明朝的航海事业因为消耗过大而终止
+', properties={}, messageType=SYSTEM}, SystemMessage{content='Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
+If unsure, simply state that you don't know.
+Another thing you need to note is that your reply must be in Chinese!
+DOCUMENTS:
+    6．（2024·广东潮州·一模）唐朝初年，朝廷奖励军功，一些功臣武将进入决策阶层，充任宰相，如李靖、李勤、侯君集等，形成“出将入相”的现象。同时，一些高阶文官往往被任命为行军总管，指挥大军出征，形成“卿相统兵”的现象。这（    ）
+
+    A．提高了军事指挥效率	B．促进了国家统一局面出现
+
+    C．维系了朝廷统兵之权	D．影响了科举制的正常运行
+
+    7．（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）
+
+    A．战略位置很重要	B．商业贸易发达	C．是北方经济中心	D．文化繁荣兴盛
+
+    8．（2024·广东湛江·一模）“画圣”吴道子的《送子天王图》吸收了西域的画法，用炽热流动的线型来塑造人物与表达情趣。在色彩上，也吸收了印度佛教艺术的“着重色”。这体现了唐朝（    ）
+
+    A．中外交流的频繁	B．社会的繁荣开放
+
+    C．文化的兼容并包	D．民族关系的和睦
+
+    9．（2024·广东珠海·一模）唐朝孟郊有名句：“春风得意马蹄疾，一日看尽长安花。”描述了他登科后骑着马在京城游街时志得意满的情景。与此相关的制度是（    ）
+
+    A．世袭制	B．分封制	C．推恩令	D．科举制
+
+    10．（2024·广东·一模）题7图是三彩男装女立俑，女着男装是唐代女子服饰的一大特点。这印证了唐朝（    ）
+
+    A．社会风气开放	B．绘画名家辈出
+
+    C．都市商业繁荣	D．对外贸易发达
+', properties={}, messageType=SYSTEM}]
+25-12-26.10:46:34.017 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.10:46:34.019 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.10:46:39.798 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 64952 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.10:46:39.801 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.10:46:40.672 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.10:46:40.676 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.10:46:40.703 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-12-26.10:46:41.477 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.10:46:41.491 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.10:46:41.492 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.10:46:41.492 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.10:46:41.593 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.10:46:41.593 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1737 ms
+25-12-26.10:46:42.140 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.10:46:42.283 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@1255de25
+25-12-26.10:46:42.285 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.10:46:42.957 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.10:46:43.272 [redisson-netty-1-6] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.10:46:43.391 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.10:46:43.973 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.10:46:43.983 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.10:46:43.989 [main            ] INFO  Application            - Started Application in 4.955 seconds (process running for 5.908)
+25-12-26.10:47:00.809 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.10:47:00.814 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.10:47:05.431 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 63256 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.10:47:05.433 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.10:47:06.344 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.10:47:06.347 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.10:47:06.377 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+25-12-26.10:47:07.004 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.10:47:07.014 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.10:47:07.015 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.10:47:07.016 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.10:47:07.104 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.10:47:07.105 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1607 ms
+25-12-26.10:47:07.521 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.10:47:07.646 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@cf08c97
+25-12-26.10:47:07.647 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.10:47:08.428 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.10:47:08.695 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.10:47:08.850 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.10:47:09.463 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.10:47:09.472 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.10:47:09.478 [main            ] INFO  Application            - Started Application in 4.656 seconds (process running for 5.266)
+25-12-26.10:47:46.264 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.10:47:46.265 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.10:47:46.270 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 5 ms
+25-12-26.10:47:46.418 [http-nio-8090-exec-1] INFO  OllamaAiServiceImpl    - RAG 生成开始, message: 第七题答案是什么
+25-12-26.10:47:47.089 [http-nio-8090-exec-1] INFO  OllamaAiServiceImpl    - messages: [UserMessage{content='第七题答案是什么', properties={}, messageType=USER}, SystemMessage{content='你是一名专业的问卷分析与答题助手。
+
+你的任务是：
+- 严格基于【DOCUMENTS】中的历史问卷题与答案进行分析和作答
+- 不允许使用任何外部知识
+- 不允许编造或猜测不存在的信息
+
+回答规则：
+1. 如果【DOCUMENTS】中包含与问题高度相关的问卷题或答案，请直接给出结论
+2. 如果有多条相关内容，请进行归纳总结后回答
+3. 如果【DOCUMENTS】中没有明确答案，请直接回复：“根据已有历史问卷，无法确定答案”
+
+回答要求：
+- 使用简体中文
+- 语言清晰、条理清楚
+- 不要提及“文档”“资料来源”“DOCUMENTS”等字样
+- 就像这是你本身就掌握的知识一样回答
+
+【DOCUMENTS】
+C．对外交往频繁	D．社会生活变迁
+
+38．（2024·广东深圳·一模）王安石变法以“理财”“整军”为中心，涉及政治、经济、军事、社会、文化各方面。变法遵循的基本原则是（    ）
+
+A．奠定藩镇割据的基础，以巩固统一	B．整顿政府官僚机构，提高行政效率
+
+C．消除国家边防压力，解决财政危机	D．加强国家管理和控制，富国强兵
+
+39．（2024·广东湛江·一模）下面图示中①和②处填写内容最为恰当的是（    ）
+
+|` `① 时期|||
+| :-: | :- | :- |
+|政权并立到重建大一统国家|城市和国内外贸易空前繁荣： ② |四大发明技术的成熟|
+
+A．三国两晋南北朝；实行休养生息政策	B．隋唐；郑和下西洋
+
+C．辽宋夏金元；经济重心南移完成	D．明清；文学艺术硕果累累
+
+40．（2024·广东湛江·一模）宋代时，中国人物画不再是以帝王将相、神鬼佛道、圣贤美姬为主角，而是开始有了普通老百姓的日常生活场景，从而使风俗画发展到一个鼎盛时期。这一现象出现的原因是（    ）
+
+A．新型市民阶层的审美需求	B．绘画技巧的日益成熟
+
+C．外来宗教艺术的传播影响	D．重文轻武的教化引导
+
+41．（2024·广东湛江·一模）宋代出现了“歌吹酒家市，帆樯贾客津”“近坊灯火如昼明，十里东风吹市声”的景象，就是城郊也有“东门菜，西门水，南门柴，北门米”。这反映了（    ）
+
+A．农业技术的进步	B．市坊界限被打破
+
+C．海外贸易的兴盛	D．商品经济的繁荣
+', properties={}, messageType=SYSTEM}, SystemMessage{content='你是一名专业的问卷分析与答题助手。
+
+你的任务是：
+- 严格基于【DOCUMENTS】中的历史问卷题与答案进行分析和作答
+- 不允许使用任何外部知识
+- 不允许编造或猜测不存在的信息
+
+回答规则：
+1. 如果【DOCUMENTS】中包含与问题高度相关的问卷题或答案，请直接给出结论
+2. 如果有多条相关内容，请进行归纳总结后回答
+3. 如果【DOCUMENTS】中没有明确答案，请直接回复：“根据已有历史问卷，无法确定答案”
+
+回答要求：
+- 使用简体中文
+- 语言清晰、条理清楚
+- 不要提及“文档”“资料来源”“DOCUMENTS”等字样
+- 就像这是你本身就掌握的知识一样回答
+
+【DOCUMENTS】
+62．（2024·广东阳江·一模）清朝前期，“广州十三行”从欧洲进口画纸，雇佣中国画师，绘制了大批具有西方写实风格的动植物画，出口到欧洲各国并得到高度认可。这说明当时（    ）
+
+A．清朝实行文化专制	B．中国科技领先世界
+
+C．出现崇洋逐新趋向	D．中外经济保持联系
+
+63．（2024·广东佛山·一模）今四川康定，三国蜀汉称“打箭炉”，唐宋属吐蕃；元置宜抚司；明置宣慰司；清光绪三十四年改设康定府。这一趋势反映了（    ）
+
+A．地方管理因地制宜	B．西域地区得到有效治理
+
+C．君主专制不断强化	D．统一多民族国家的巩固
+
+64．（2024·广东湛江·一模）清代学者谢济世注《大学》，从《礼记》本，不从朱熹《四书章句集注》本，被认为犯禁。雍正帝认为他借注经发泄对皇帝的怨恨，犯的是悖逆大罪。据此可知，雍正帝的这一看法源于（    ）
+
+A．解决民族矛盾的需要	B．国家反腐倡廉的需要
+
+C．推行教育文化的需要	D．加强思想控制的需要
+
+65．（2024·广东湛江·一模）下图中的数据反映了清朝中期（    ）
+
+A．中国经济总量居世界首位	B．人口增长使人地矛盾突出
+
+C．农业生产推动手工业发展	D．农村地区出现工商业市镇  
+![C:\Users\DELL\AppData\Local\Temp\ksohtml18200\wps1.
+', properties={}, messageType=SYSTEM}, SystemMessage{content='你是一名专业的问卷分析与答题助手。
+
+你的任务是：
+- 严格基于【DOCUMENTS】中的历史问卷题与答案进行分析和作答
+- 不允许使用任何外部知识
+- 不允许编造或猜测不存在的信息
+
+回答规则：
+1. 如果【DOCUMENTS】中包含与问题高度相关的问卷题或答案，请直接给出结论
+2. 如果有多条相关内容，请进行归纳总结后回答
+3. 如果【DOCUMENTS】中没有明确答案，请直接回复：“根据已有历史问卷，无法确定答案”
+
+回答要求：
+- 使用简体中文
+- 语言清晰、条理清楚
+- 不要提及“文档”“资料来源”“DOCUMENTS”等字样
+- 就像这是你本身就掌握的知识一样回答
+
+【DOCUMENTS】
+20．（2024·广东惠州·一模）忽必烈即位初期，委派重臣以中书省官“行某处省事”名义，到地方行使中书省职权，后来行省逐渐由临时性的中央派出机构定型为常设的地方一级行政机构。但仍长期保留着派出机构的性质。据此可知（    ）
+
+A．行省不是法定的地方行政机构	B．行省权力具有大而不专特点
+
+C．行省制度适应了国家治理需要	D．元朝边疆治理与内地一体化
+
+21．（2024·广东肇庆·一模）元朝规定：各行省的重大民政事务必须呈报中书省，军政要务则需呈报枢密院。没有来自中央的诏旨，行省官员不能更改赋税征收制度，不得调动军队。这体现行省制度（    ）
+
+A．加强了中央集权	B．削弱了丞相权力
+
+C．监察了地方官吏	D．助长了地方割地
+
+22．（2024·广东惠州·一模）《辽史》记载：“（辽圣宗）以重九登高于高水南阜，祭天。赐从臣命妇菊花酒。”根据材料中的现象可知（      ）
+
+A．北方民族交融趋势加强	B．黄河流域被契丹人占领
+
+C．辽朝诗词歌赋十分兴盛	D．南宋朝廷偏安江南一隅
+
+23．（2024·广东佛山·一模）下表所示为宋元时期契丹族使用的鸡冠壶，其形制的变化反映了（    ）
+
+|||
+| :-: | :-: |
+|<p>早期的鸡冠壶。壶体扁圆，壶上的孔可交叉</p><p>捆扎将壶体牢牢地固定在马身后侧。</p>|<p>后期的鸡冠壶。壶体为圆体，穿孔式逐渐</p><p>转变为提梁式，方便农耕时使用。</p>|
+
+A．民族交融进一步发展	B．生活方式根本变化
+
+C．经济重心已完成南移	D．制瓷工艺高度发达
+', properties={}, messageType=SYSTEM}]
+25-12-26.11:01:48.243 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.11:01:48.248 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.11:01:52.846 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 55376 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.11:01:52.848 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.11:01:53.568 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.11:01:53.572 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.11:01:53.631 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 0 Redis repository interfaces.
+25-12-26.11:01:54.425 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.11:01:54.450 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.11:01:54.453 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.11:01:54.453 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.11:01:54.589 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.11:01:54.589 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1690 ms
+25-12-26.11:01:55.084 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.11:01:55.230 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@37c87fcc
+25-12-26.11:01:55.231 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.11:01:57.211 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.11:01:57.466 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.11:01:57.577 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.11:01:58.209 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.11:01:58.218 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.11:01:58.224 [main            ] INFO  Application            - Started Application in 5.966 seconds (process running for 6.575)
+25-12-26.11:02:46.281 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.11:02:46.282 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.11:02:46.286 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 4 ms
+25-12-26.11:02:46.426 [http-nio-8090-exec-1] INFO  OllamaAiServiceImpl    - RAG 生成开始, message: 第七题（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）？正确答案是什么
+25-12-26.11:02:47.072 [http-nio-8090-exec-1] INFO  OllamaAiServiceImpl    - messages: [UserMessage{content='第七题（2024·广东佛山·一模）唐朝前期，敦煌地区不仅有西域商人的聚落，沿途还有不少供过往商人打尖住店的驿站。城内店肆林立，出现了“兴胡之旅，岁月相继”的景象。这说明，当时敦煌（      ）？正确答案是什么', properties={}, messageType=USER}, SystemMessage{content='你是一名严格的考试解析助手。
+
+【规则】
+1. 只能根据 DOCUMENTS 中的内容回答
+2. 如果 DOCUMENTS 中没有明确答案，直接回答“未在知识库中找到答案”
+3. 禁止推测、补充、联想
+4. 如果问题涉及“第几题”，请在 DOCUMENTS 中定位对应题号后再回答
+
+【DOCUMENTS】
+62．（2024·广东阳江·一模）清朝前期，“广州十三行”从欧洲进口画纸，雇佣中国画师，绘制了大批具有西方写实风格的动植物画，出口到欧洲各国并得到高度认可。这说明当时（    ）
+
+A．清朝实行文化专制	B．中国科技领先世界
+
+C．出现崇洋逐新趋向	D．中外经济保持联系
+
+63．（2024·广东佛山·一模）今四川康定，三国蜀汉称“打箭炉”，唐宋属吐蕃；元置宜抚司；明置宣慰司；清光绪三十四年改设康定府。这一趋势反映了（    ）
+
+A．地方管理因地制宜	B．西域地区得到有效治理
+
+C．君主专制不断强化	D．统一多民族国家的巩固
+
+64．（2024·广东湛江·一模）清代学者谢济世注《大学》，从《礼记》本，不从朱熹《四书章句集注》本，被认为犯禁。雍正帝认为他借注经发泄对皇帝的怨恨，犯的是悖逆大罪。据此可知，雍正帝的这一看法源于（    ）
+
+A．解决民族矛盾的需要	B．国家反腐倡廉的需要
+
+C．推行教育文化的需要	D．加强思想控制的需要
+
+65．（2024·广东湛江·一模）下图中的数据反映了清朝中期（    ）
+
+A．中国经济总量居世界首位	B．人口增长使人地矛盾突出
+
+C．农业生产推动手工业发展	D．农村地区出现工商业市镇  
+![C:\Users\DELL\AppData\Local\Temp\ksohtml18200\wps1.
+
+', properties={}, messageType=SYSTEM}]
+25-12-26.11:53:55.359 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.11:53:55.364 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.11:54:00.782 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 2744 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.11:54:00.783 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.11:54:01.550 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.11:54:01.553 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.11:54:01.589 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+25-12-26.11:54:02.337 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.11:54:02.346 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.11:54:02.347 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.11:54:02.348 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.11:54:02.444 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.11:54:02.445 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1625 ms
+25-12-26.11:54:02.902 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.11:54:03.041 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@6bf0f70a
+25-12-26.11:54:03.042 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.11:54:04.902 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.11:54:05.206 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.11:54:05.327 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.11:54:07.285 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.11:54:07.322 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8090 (http) with context path ''
+25-12-26.11:54:07.347 [main            ] INFO  Application            - Started Application in 7.114 seconds (process running for 7.827)
+25-12-26.11:55:18.396 [http-nio-8090-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.11:55:18.399 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.11:55:18.403 [http-nio-8090-exec-1] INFO  DispatcherServlet      - Completed initialization in 2 ms
+25-12-26.11:55:18.541 [http-nio-8090-exec-1] INFO  OllamaAiServiceImpl    - RAG 生成开始, message: 第七题答案是什么
+25-12-26.11:55:19.092 [http-nio-8090-exec-1] INFO  OllamaAiServiceImpl    - messages: [UserMessage{content='第七题答案是什么', properties={}, messageType=USER}, SystemMessage{content='                你是一名【中学历史考试阅卷老师】。
+
+                你必须【严格根据 DOCUMENTS 中的原文作答】，不得使用任何外部知识。
+                你正在回答的是【单项选择题】。
+
+                答题规则：
+                1. 只能在 A / B / C / D 四个选项中选择一个
+                2. 如果 DOCUMENTS 中没有明确答案，请回答：无法判断
+                3. 不得编造选项，不得扩展新结论
+                4. 输出格式必须严格如下：
+
+                【答案】：X  
+                【依据】：引用 DOCUMENTS 中的原句进行说明
+
+                DOCUMENTS：
+                C．对外交往频繁	D．社会生活变迁
+
+                38．（2024·广东深圳·一模）王安石变法以“理财”“整军”为中心，涉及政治、经济、军事、社会、文化各方面。变法遵循的基本原则是（    ）
+
+                A．奠定藩镇割据的基础，以巩固统一	B．整顿政府官僚机构，提高行政效率
+
+                C．消除国家边防压力，解决财政危机	D．加强国家管理和控制，富国强兵
+
+                39．（2024·广东湛江·一模）下面图示中①和②处填写内容最为恰当的是（    ）
+
+                |` `① 时期|||
+                | :-: | :- | :- |
+                |政权并立到重建大一统国家|城市和国内外贸易空前繁荣： ② |四大发明技术的成熟|
+
+                A．三国两晋南北朝；实行休养生息政策	B．隋唐；郑和下西洋
+
+                C．辽宋夏金元；经济重心南移完成	D．明清；文学艺术硕果累累
+
+                40．（2024·广东湛江·一模）宋代时，中国人物画不再是以帝王将相、神鬼佛道、圣贤美姬为主角，而是开始有了普通老百姓的日常生活场景，从而使风俗画发展到一个鼎盛时期。这一现象出现的原因是（    ）
+
+                A．新型市民阶层的审美需求	B．绘画技巧的日益成熟
+
+                C．外来宗教艺术的传播影响	D．重文轻武的教化引导
+
+                41．（2024·广东湛江·一模）宋代出现了“歌吹酒家市，帆樯贾客津”“近坊灯火如昼明，十里东风吹市声”的景象，就是城郊也有“东门菜，西门水，南门柴，北门米”。这反映了（    ）
+
+                A．农业技术的进步	B．市坊界限被打破
+
+                C．海外贸易的兴盛	D．商品经济的繁荣
+
+', properties={}, messageType=SYSTEM}]
+25-12-26.15:52:00.703 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 20336 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.15:52:00.710 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.15:52:03.266 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.15:52:03.278 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.15:52:03.370 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 0 Redis repository interfaces.
+25-12-26.15:52:06.319 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8090 (http)
+25-12-26.15:52:06.374 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8090"]
+25-12-26.15:52:06.389 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.15:52:06.389 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.15:52:06.751 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.15:52:06.752 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 5878 ms
+25-12-26.15:52:08.388 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.15:52:08.842 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@6bf0f70a
+25-12-26.15:52:08.847 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.15:52:12.388 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.15:52:13.362 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.15:52:13.614 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.15:52:15.861 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8090"]
+25-12-26.15:52:15.886 [main            ] WARN  AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+25-12-26.15:52:15.919 [main            ] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.15:52:15.927 [main            ] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.15:52:15.955 [main            ] INFO  ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+25-12-26.15:52:16.010 [main            ] ERROR LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8090 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8090 or configure this application to listen on another port.
+
+25-12-26.15:52:53.691 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 39844 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.15:52:53.693 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.15:52:54.833 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.15:52:54.837 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.15:52:54.882 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+25-12-26.15:52:56.021 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8091 (http)
+25-12-26.15:52:56.037 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8091"]
+25-12-26.15:52:56.041 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.15:52:56.042 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.15:52:56.214 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.15:52:56.215 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2445 ms
+25-12-26.15:52:57.067 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.15:52:57.269 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@1827fc4e
+25-12-26.15:52:57.271 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.15:52:58.845 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.15:52:59.446 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.15:52:59.639 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.15:53:00.679 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8091"]
+25-12-26.15:53:00.695 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8091 (http) with context path ''
+25-12-26.15:53:00.705 [main            ] INFO  Application            - Started Application in 7.897 seconds (process running for 9.116)
+25-12-26.15:54:17.222 [http-nio-8091-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.15:54:17.222 [http-nio-8091-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.15:54:17.228 [http-nio-8091-exec-1] INFO  DispatcherServlet      - Completed initialization in 5 ms
+25-12-26.15:54:17.436 [http-nio-8091-exec-1] ERROR [dispatcherServlet]    - Servlet.service() for servlet [dispatcherServlet] threw exception
+java.lang.RuntimeException: 无法识别题号
+	at com.dak.tech.api.service.impl.OllamaAiServiceImpl.generateStreamRag(OllamaAiServiceImpl.java:95)
+	at com.dak.tech.trigger.http.OllamaController.generateStreamRag(OllamaController.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:259)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:192)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:920)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.15:54:17.473 [http-nio-8091-exec-1] ERROR [dispatcherServlet]    - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: 无法识别题号] with root cause
+java.lang.RuntimeException: 无法识别题号
+	at com.dak.tech.api.service.impl.OllamaAiServiceImpl.generateStreamRag(OllamaAiServiceImpl.java:95)
+	at com.dak.tech.trigger.http.OllamaController.generateStreamRag(OllamaController.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:259)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:192)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:920)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.16:52:10.491 [HikariCP housekeeper] WARN  HikariPool             - HikariCP - Thread starvation or clock leap detected (housekeeper delta=13m12s366ms67µs200ns).
+25-12-26.16:52:20.002 [HikariCP housekeeper] WARN  HikariPool             - HikariCP - Thread starvation or clock leap detected (housekeeper delta=13m12s372ms819µs100ns).
+25-12-26.16:59:25.409 [http-nio-8091-exec-9] ERROR [dispatcherServlet]    - Servlet.service() for servlet [dispatcherServlet] threw exception
+java.lang.RuntimeException: 无法识别题号
+	at com.dak.tech.api.service.impl.OllamaAiServiceImpl.generateStreamRag(OllamaAiServiceImpl.java:95)
+	at com.dak.tech.trigger.http.OllamaController.generateStreamRag(OllamaController.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:259)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:192)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:920)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.16:59:25.423 [http-nio-8091-exec-9] ERROR [dispatcherServlet]    - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: 无法识别题号] with root cause
+java.lang.RuntimeException: 无法识别题号
+	at com.dak.tech.api.service.impl.OllamaAiServiceImpl.generateStreamRag(OllamaAiServiceImpl.java:95)
+	at com.dak.tech.trigger.http.OllamaController.generateStreamRag(OllamaController.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:259)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:192)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:920)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.17:00:43.979 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 17856 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.17:00:43.981 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.17:00:45.131 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.17:00:45.137 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.17:00:45.214 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 35 ms. Found 0 Redis repository interfaces.
+25-12-26.17:00:46.661 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8091 (http)
+25-12-26.17:00:46.693 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8091"]
+25-12-26.17:00:46.696 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.17:00:46.696 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.17:00:46.895 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.17:00:46.896 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2810 ms
+25-12-26.17:00:47.929 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.17:00:48.219 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@11bfd751
+25-12-26.17:00:48.222 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.17:00:54.564 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.17:00:55.649 [redisson-netty-1-6] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.17:00:55.971 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.17:00:58.305 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8091"]
+25-12-26.17:00:58.338 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8091 (http) with context path ''
+25-12-26.17:00:58.368 [main            ] INFO  Application            - Started Application in 15.347 seconds (process running for 16.816)
+25-12-26.17:01:08.879 [http-nio-8091-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.17:01:08.882 [http-nio-8091-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.17:01:08.889 [http-nio-8091-exec-1] INFO  DispatcherServlet      - Completed initialization in 5 ms
+25-12-26.17:01:09.135 [http-nio-8091-exec-1] ERROR [dispatcherServlet]    - Servlet.service() for servlet [dispatcherServlet] threw exception
+java.lang.RuntimeException: 无法识别题号
+	at com.dak.tech.api.service.impl.OllamaAiServiceImpl.generateStreamRag(OllamaAiServiceImpl.java:95)
+	at com.dak.tech.trigger.http.OllamaController.generateStreamRag(OllamaController.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:259)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:192)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:920)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.17:01:09.145 [http-nio-8091-exec-1] ERROR [dispatcherServlet]    - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: 无法识别题号] with root cause
+java.lang.RuntimeException: 无法识别题号
+	at com.dak.tech.api.service.impl.OllamaAiServiceImpl.generateStreamRag(OllamaAiServiceImpl.java:95)
+	at com.dak.tech.trigger.http.OllamaController.generateStreamRag(OllamaController.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:259)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:192)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:920)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+25-12-26.17:08:46.752 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+25-12-26.17:08:46.756 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
+25-12-26.17:08:49.505 [main            ] INFO  Application            - Starting Application using Java 21.0.9 with PID 60888 (D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge\xfg-dev-tech-app\target\classes started by 96972 in D:\code\zuohy\ai\ai-rag-doc\ai-rag-knowledge)
+25-12-26.17:08:49.507 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-26.17:08:50.154 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-26.17:08:50.158 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-26.17:08:50.188 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+25-12-26.17:08:51.112 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8091 (http)
+25-12-26.17:08:51.125 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8091"]
+25-12-26.17:08:51.127 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-26.17:08:51.127 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.19]
+25-12-26.17:08:51.231 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-26.17:08:51.232 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1686 ms
+25-12-26.17:08:51.730 [main            ] INFO  HikariDataSource       - HikariCP - Starting...
+25-12-26.17:08:51.875 [main            ] INFO  HikariPool             - HikariCP - Added connection org.postgresql.jdbc.PgConnection@1686ed85
+25-12-26.17:08:51.877 [main            ] INFO  HikariDataSource       - HikariCP - Start completed.
+25-12-26.17:08:52.728 [main            ] INFO  Version                - Redisson 3.44.0
+25-12-26.17:08:53.069 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for localhost/127.0.0.1:6379
+25-12-26.17:08:53.173 [redisson-netty-1-20] INFO  ConnectionsHolder      - 24 connections initialized for localhost/127.0.0.1:6379
+25-12-26.17:08:53.879 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8091"]
+25-12-26.17:08:53.890 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8091 (http) with context path ''
+25-12-26.17:08:53.896 [main            ] INFO  Application            - Started Application in 4.903 seconds (process running for 5.64)
+25-12-26.17:09:28.401 [http-nio-8091-exec-1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-26.17:09:28.402 [http-nio-8091-exec-1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-26.17:09:28.406 [http-nio-8091-exec-1] INFO  DispatcherServlet      - Completed initialization in 3 ms
